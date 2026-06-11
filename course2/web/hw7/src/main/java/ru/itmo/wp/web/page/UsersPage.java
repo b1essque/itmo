@@ -1,0 +1,32 @@
+package ru.itmo.wp.web.page;
+
+import ru.itmo.wp.model.domain.User;
+import ru.itmo.wp.model.exception.ValidationException;
+import ru.itmo.wp.web.annotation.Json;
+
+import javax.servlet.http.HttpServletRequest;
+import java.util.Map;
+
+/** @noinspection unused*/
+public class UsersPage extends Page {
+    private void action(HttpServletRequest request, Map<String, Object> view) {
+        // No operations.
+    }
+
+    @Json
+    private void findAll(HttpServletRequest request, Map<String, Object> view) {
+        view.put("users", userService.findAll());
+    }
+
+    @Json
+    private void findUser(HttpServletRequest request, Map<String, Object> view) {
+        view.put("user", userService.find(Long.parseLong(request.getParameter("userId"))));
+    }
+
+    @Json
+    private void setAdmin(HttpServletRequest request, Map<String, Object> view) throws ValidationException {
+        User currentUser = getSessionUser(request);
+        userService.setAdmin(request.getParameter("id"), request.getParameter("admin"), currentUser);
+        view.put("success", true);
+    }
+}
