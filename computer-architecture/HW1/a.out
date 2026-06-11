@@ -1,0 +1,2050 @@
+#! /usr/bin/vvp
+:ivl_version "11.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2009.vpi";
+S_0x55cc3fc0e790 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0x55cc3fc30ed0 .scope module, "tester" "tester" 3 17;
+ .timescale 0 0;
+v0x55cc3fcd2ea0_0 .var "a", 1 0;
+v0x55cc3fcd3010_0 .net "any_out", 1 0, L_0x55cc3fce8f40;  1 drivers
+v0x55cc3fcd30d0_0 .var "b", 1 0;
+v0x55cc3fcd3200_0 .net "consensus_out", 1 0, L_0x55cc3fced3e0;  1 drivers
+v0x55cc3fcd32c0_0 .var "errors", 31 0;
+v0x55cc3fcd33a0_0 .var "i", 31 0;
+v0x55cc3fcd3460_0 .net "max_out", 1 0, L_0x55cc3fce3080;  1 drivers
+v0x55cc3fcd3550_0 .net "min_out", 1 0, L_0x55cc3fce0780;  1 drivers
+v0x55cc3fcd3660_0 .net "out", 1 0, v0x55cc3fcd2d00_0;  1 drivers
+v0x55cc3fcd37b0_0 .var "oute", 1 0;
+v0x55cc3fcd3870 .array "testvectors", 8 0, 5 0;
+v0x55cc3fcd3930_0 .var "vectornum", 31 0;
+v0x55cc3fcd3a10_0 .var "verdict", 0 0;
+S_0x55cc3fc62b50 .scope module, "any_to_test" "ternary_any" 3 26, 4 125 0, S_0x55cc3fc30ed0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 2 "a";
+    .port_info 1 /INPUT 2 "b";
+    .port_info 2 /OUTPUT 2 "out";
+v0x55cc3fcab6f0_0 .net "a", 1 0, v0x55cc3fcd2ea0_0;  1 drivers
+RS_0x7f42c07f5048 .resolv tri, L_0x55cc3fce5cd0, L_0x55cc3fce5dd0;
+v0x55cc3fcab7d0_0 .net8 "a0", 0 0, RS_0x7f42c07f5048;  2 drivers, strength-aware
+RS_0x7f42c07f5078 .resolv tri, L_0x55cc3fce5ee0, L_0x55cc3fce5fe0;
+v0x55cc3fcab890_0 .net8 "a1", 0 0, RS_0x7f42c07f5078;  2 drivers, strength-aware
+RS_0x7f42c07f51f8 .resolv tri, L_0x55cc3fce6ee0, L_0x55cc3fce6fc0;
+v0x55cc3fcab960_0 .net8 "a11", 0 0, RS_0x7f42c07f51f8;  2 drivers, strength-aware
+RS_0x7f42c07f5528 .resolv tri, L_0x55cc3fce7f00, L_0x55cc3fce7fe0;
+v0x55cc3fcaba90_0 .net8 "a1b1", 0 0, RS_0x7f42c07f5528;  2 drivers, strength-aware
+RS_0x7f42c07f5858 .resolv tri, L_0x55cc3fce58f0, L_0x55cc3fce59d0;
+v0x55cc3fcabbc0_0 .net8 "and_ab0", 0 0, RS_0x7f42c07f5858;  2 drivers, strength-aware
+v0x55cc3fcabcf0_0 .net "b", 1 0, v0x55cc3fcd30d0_0;  1 drivers
+RS_0x7f42c07f59d8 .resolv tri, L_0x55cc3fce6400, L_0x55cc3fce6500;
+v0x55cc3fcabd90_0 .net8 "b0", 0 0, RS_0x7f42c07f59d8;  2 drivers, strength-aware
+RS_0x7f42c07f5a08 .resolv tri, L_0x55cc3fce6660, L_0x55cc3fce6760;
+v0x55cc3fcabe30_0 .net8 "b1", 0 0, RS_0x7f42c07f5a08;  2 drivers, strength-aware
+RS_0x7f42c07f53a8 .resolv tri, L_0x55cc3fce79a0, L_0x55cc3fce7a80;
+v0x55cc3fcabf60_0 .net8 "b11", 0 0, RS_0x7f42c07f53a8;  2 drivers, strength-aware
+RS_0x7f42c07f5e58 .resolv tri, L_0x55cc3fce7440, L_0x55cc3fce7520;
+v0x55cc3fcac090_0 .net8 "b1a1", 0 0, RS_0x7f42c07f5e58;  2 drivers, strength-aware
+RS_0x7f42c07f5fd8 .resolv tri, L_0x55cc3fce3560, L_0x55cc3fce3640;
+v0x55cc3fcac1c0_0 .net8 "or_a", 0 0, RS_0x7f42c07f5fd8;  2 drivers, strength-aware
+RS_0x7f42c07f6308 .resolv tri, L_0x55cc3fce4ae0, L_0x55cc3fce4bc0;
+v0x55cc3fcac2f0_0 .net8 "or_ab1", 0 0, RS_0x7f42c07f6308;  2 drivers, strength-aware
+RS_0x7f42c07f6008 .resolv tri, L_0x55cc3fce3cf0, L_0x55cc3fce3dd0;
+v0x55cc3fcac420_0 .net8 "or_b", 0 0, RS_0x7f42c07f6008;  2 drivers, strength-aware
+RS_0x7f42c07f6188 .resolv tri, L_0x55cc3fce45c0, L_0x55cc3fce46a0;
+v0x55cc3fcac550_0 .net8 "or_combined", 0 0, RS_0x7f42c07f6188;  2 drivers, strength-aware
+v0x55cc3fcac680_0 .net "out", 1 0, L_0x55cc3fce8f40;  alias, 1 drivers
+RS_0x7f42c07f7418 .resolv tri, L_0x55cc3fce8690, L_0x55cc3fce8770;
+v0x55cc3fcac760_0 .net8 "out_final", 0 0, RS_0x7f42c07f7418;  2 drivers, strength-aware
+L_0x55cc3fce3720 .part v0x55cc3fcd2ea0_0, 0, 1;
+L_0x55cc3fce3850 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fce3eb0 .part v0x55cc3fcd30d0_0, 0, 1;
+L_0x55cc3fce3fe0 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fce4ca0 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fce4d40 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fce5ab0 .part v0x55cc3fcd2ea0_0, 0, 1;
+L_0x55cc3fce5b50 .part v0x55cc3fcd30d0_0, 0, 1;
+L_0x55cc3fce5e40 .part v0x55cc3fcd2ea0_0, 0, 1;
+L_0x55cc3fce60f0 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fce65c0 .part v0x55cc3fcd30d0_0, 0, 1;
+L_0x55cc3fce6870 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fce7600 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fce80c0 .part v0x55cc3fcd2ea0_0, 1, 1;
+RS_0x7f42c07f76e8 .resolv tri, L_0x55cc3fce8d30, L_0x55cc3fce8e60;
+RS_0x7f42c07f6488 .resolv tri, L_0x55cc3fce5380, L_0x55cc3fce54b0;
+L_0x55cc3fce8f40 .concat8 [ 1 1 0 0], RS_0x7f42c07f76e8, RS_0x7f42c07f6488;
+S_0x55cc3fc6c060 .scope module, "and_a11" "and_gate" 4 165, 4 44 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fc9cf10_0 .net8 "in1", 0 0, RS_0x7f42c07f5048;  alias, 2 drivers, strength-aware
+v0x55cc3fc9cfb0_0 .net8 "in2", 0 0, RS_0x7f42c07f5078;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f50d8 .resolv tri, L_0x55cc3fce6b90, L_0x55cc3fce6c50, L_0x55cc3fce6de0;
+v0x55cc3fc9d050_0 .net8 "nand_out", 0 0, RS_0x7f42c07f50d8;  3 drivers, strength-aware
+v0x55cc3fc9d140_0 .net8 "out", 0 0, RS_0x7f42c07f51f8;  alias, 2 drivers, strength-aware
+S_0x55cc3fc6fe80 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fc6c060;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd8800 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6b90 .functor PMOS 1, L_0x55cc3fcd8800, RS_0x7f42c07f5048, C4<0>, C4<0>;
+L_0x55cc3fce6c50 .functor PMOS 1, L_0x55cc3fcd8800, RS_0x7f42c07f5078, C4<0>, C4<0>;
+L_0x55cc3fcd8760 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6d70 .functor NMOS 1, L_0x55cc3fcd8760, RS_0x7f42c07f5048, C4<0>, C4<0>;
+L_0x55cc3fce6de0 .functor NMOS 1, L_0x55cc3fce6d70, RS_0x7f42c07f5078, C4<0>, C4<0>;
+v0x55cc3fbd6f70_0 .net8 "gnd", 0 0, L_0x55cc3fcd8760;  1 drivers, strength-aware
+v0x55cc3fc9c5a0_0 .net8 "in1", 0 0, RS_0x7f42c07f5048;  alias, 2 drivers, strength-aware
+v0x55cc3fc9c660_0 .net8 "in2", 0 0, RS_0x7f42c07f5078;  alias, 2 drivers, strength-aware
+v0x55cc3fc9c700_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce6d70;  1 drivers, strength-aware
+v0x55cc3fc9c7c0_0 .net8 "out", 0 0, RS_0x7f42c07f50d8;  alias, 3 drivers, strength-aware
+v0x55cc3fc9c8d0_0 .net8 "pwr", 0 0, L_0x55cc3fcd8800;  1 drivers, strength-aware
+S_0x55cc3fc9ca10 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fc6c060;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd8960 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6ee0 .functor PMOS 1, L_0x55cc3fcd8960, RS_0x7f42c07f50d8, C4<0>, C4<0>;
+L_0x55cc3fcd88c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6fc0 .functor NMOS 1, L_0x55cc3fcd88c0, RS_0x7f42c07f50d8, C4<0>, C4<0>;
+v0x55cc3fc9cbf0_0 .net8 "gnd", 0 0, L_0x55cc3fcd88c0;  1 drivers, strength-aware
+v0x55cc3fc9ccd0_0 .net8 "in", 0 0, RS_0x7f42c07f50d8;  alias, 3 drivers, strength-aware
+v0x55cc3fc9cd90_0 .net8 "out", 0 0, RS_0x7f42c07f51f8;  alias, 2 drivers, strength-aware
+v0x55cc3fc9ce30_0 .net8 "vdd", 0 0, L_0x55cc3fcd8960;  1 drivers, strength-aware
+S_0x55cc3fc9d1e0 .scope module, "and_a1b1" "and_gate" 4 169, 4 44 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fc9e130_0 .net "in1", 0 0, L_0x55cc3fce80c0;  1 drivers
+v0x55cc3fc9e200_0 .net8 "in2", 0 0, RS_0x7f42c07f53a8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f5408 .resolv tri, L_0x55cc3fce7b60, L_0x55cc3fce7c70, L_0x55cc3fce7e00;
+v0x55cc3fc9e2d0_0 .net8 "nand_out", 0 0, RS_0x7f42c07f5408;  3 drivers, strength-aware
+v0x55cc3fc9e3f0_0 .net8 "out", 0 0, RS_0x7f42c07f5528;  alias, 2 drivers, strength-aware
+S_0x55cc3fc9d410 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fc9d1e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd9040 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7b60 .functor PMOS 1, L_0x55cc3fcd9040, L_0x55cc3fce80c0, C4<0>, C4<0>;
+L_0x55cc3fce7c70 .functor PMOS 1, L_0x55cc3fcd9040, RS_0x7f42c07f53a8, C4<0>, C4<0>;
+L_0x55cc3fcd8fa0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7d90 .functor NMOS 1, L_0x55cc3fcd8fa0, L_0x55cc3fce80c0, C4<0>, C4<0>;
+L_0x55cc3fce7e00 .functor NMOS 1, L_0x55cc3fce7d90, RS_0x7f42c07f53a8, C4<0>, C4<0>;
+v0x55cc3fc9d680_0 .net8 "gnd", 0 0, L_0x55cc3fcd8fa0;  1 drivers, strength-aware
+v0x55cc3fc9d760_0 .net "in1", 0 0, L_0x55cc3fce80c0;  alias, 1 drivers
+v0x55cc3fc9d820_0 .net8 "in2", 0 0, RS_0x7f42c07f53a8;  alias, 2 drivers, strength-aware
+v0x55cc3fc9d8f0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce7d90;  1 drivers, strength-aware
+v0x55cc3fc9d9b0_0 .net8 "out", 0 0, RS_0x7f42c07f5408;  alias, 3 drivers, strength-aware
+v0x55cc3fc9dac0_0 .net8 "pwr", 0 0, L_0x55cc3fcd9040;  1 drivers, strength-aware
+S_0x55cc3fc9dc00 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fc9d1e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd91a0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7f00 .functor PMOS 1, L_0x55cc3fcd91a0, RS_0x7f42c07f5408, C4<0>, C4<0>;
+L_0x55cc3fcd9100 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7fe0 .functor NMOS 1, L_0x55cc3fcd9100, RS_0x7f42c07f5408, C4<0>, C4<0>;
+v0x55cc3fc9dde0_0 .net8 "gnd", 0 0, L_0x55cc3fcd9100;  1 drivers, strength-aware
+v0x55cc3fc9dec0_0 .net8 "in", 0 0, RS_0x7f42c07f5408;  alias, 3 drivers, strength-aware
+v0x55cc3fc9df80_0 .net8 "out", 0 0, RS_0x7f42c07f5528;  alias, 2 drivers, strength-aware
+v0x55cc3fc9e050_0 .net8 "vdd", 0 0, L_0x55cc3fcd91a0;  1 drivers, strength-aware
+S_0x55cc3fc9e490 .scope module, "and_ab0_gate" "and_gate" 4 158, 4 44 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fc9f3f0_0 .net "in1", 0 0, L_0x55cc3fce5ab0;  1 drivers
+v0x55cc3fc9f4c0_0 .net "in2", 0 0, L_0x55cc3fce5b50;  1 drivers
+RS_0x7f42c07f5738 .resolv tri, L_0x55cc3fce5590, L_0x55cc3fce56a0, L_0x55cc3fce57f0;
+v0x55cc3fc9f590_0 .net8 "nand_out", 0 0, RS_0x7f42c07f5738;  3 drivers, strength-aware
+v0x55cc3fc9f6b0_0 .net8 "out", 0 0, RS_0x7f42c07f5858;  alias, 2 drivers, strength-aware
+S_0x55cc3fc9e6f0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fc9e490;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd7fc0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5590 .functor PMOS 1, L_0x55cc3fcd7fc0, L_0x55cc3fce5ab0, C4<0>, C4<0>;
+L_0x55cc3fce56a0 .functor PMOS 1, L_0x55cc3fcd7fc0, L_0x55cc3fce5b50, C4<0>, C4<0>;
+L_0x55cc3fcd7f20 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5730 .functor NMOS 1, L_0x55cc3fcd7f20, L_0x55cc3fce5ab0, C4<0>, C4<0>;
+L_0x55cc3fce57f0 .functor NMOS 1, L_0x55cc3fce5730, L_0x55cc3fce5b50, C4<0>, C4<0>;
+v0x55cc3fc9e940_0 .net8 "gnd", 0 0, L_0x55cc3fcd7f20;  1 drivers, strength-aware
+v0x55cc3fc9ea20_0 .net "in1", 0 0, L_0x55cc3fce5ab0;  alias, 1 drivers
+v0x55cc3fc9eae0_0 .net "in2", 0 0, L_0x55cc3fce5b50;  alias, 1 drivers
+v0x55cc3fc9ebb0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce5730;  1 drivers, strength-aware
+v0x55cc3fc9ec70_0 .net8 "out", 0 0, RS_0x7f42c07f5738;  alias, 3 drivers, strength-aware
+v0x55cc3fc9ed80_0 .net8 "pwr", 0 0, L_0x55cc3fcd7fc0;  1 drivers, strength-aware
+S_0x55cc3fc9eec0 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fc9e490;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd8120 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce58f0 .functor PMOS 1, L_0x55cc3fcd8120, RS_0x7f42c07f5738, C4<0>, C4<0>;
+L_0x55cc3fcd8080 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce59d0 .functor NMOS 1, L_0x55cc3fcd8080, RS_0x7f42c07f5738, C4<0>, C4<0>;
+v0x55cc3fc9f0a0_0 .net8 "gnd", 0 0, L_0x55cc3fcd8080;  1 drivers, strength-aware
+v0x55cc3fc9f180_0 .net8 "in", 0 0, RS_0x7f42c07f5738;  alias, 3 drivers, strength-aware
+v0x55cc3fc9f240_0 .net8 "out", 0 0, RS_0x7f42c07f5858;  alias, 2 drivers, strength-aware
+v0x55cc3fc9f310_0 .net8 "vdd", 0 0, L_0x55cc3fcd8120;  1 drivers, strength-aware
+S_0x55cc3fc9f750 .scope module, "and_b11" "and_gate" 4 168, 4 44 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fca06d0_0 .net8 "in1", 0 0, RS_0x7f42c07f59d8;  alias, 2 drivers, strength-aware
+v0x55cc3fca0770_0 .net8 "in2", 0 0, RS_0x7f42c07f5a08;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f5a68 .resolv tri, L_0x55cc3fce76a0, L_0x55cc3fce7710, L_0x55cc3fce78a0;
+v0x55cc3fca0840_0 .net8 "nand_out", 0 0, RS_0x7f42c07f5a68;  3 drivers, strength-aware
+v0x55cc3fca0960_0 .net8 "out", 0 0, RS_0x7f42c07f53a8;  alias, 2 drivers, strength-aware
+S_0x55cc3fc9f980 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fc9f750;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd8d80 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce76a0 .functor PMOS 1, L_0x55cc3fcd8d80, RS_0x7f42c07f59d8, C4<0>, C4<0>;
+L_0x55cc3fce7710 .functor PMOS 1, L_0x55cc3fcd8d80, RS_0x7f42c07f5a08, C4<0>, C4<0>;
+L_0x55cc3fcd8ce0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7830 .functor NMOS 1, L_0x55cc3fcd8ce0, RS_0x7f42c07f59d8, C4<0>, C4<0>;
+L_0x55cc3fce78a0 .functor NMOS 1, L_0x55cc3fce7830, RS_0x7f42c07f5a08, C4<0>, C4<0>;
+v0x55cc3fc9fbf0_0 .net8 "gnd", 0 0, L_0x55cc3fcd8ce0;  1 drivers, strength-aware
+v0x55cc3fc9fcd0_0 .net8 "in1", 0 0, RS_0x7f42c07f59d8;  alias, 2 drivers, strength-aware
+v0x55cc3fc9fd90_0 .net8 "in2", 0 0, RS_0x7f42c07f5a08;  alias, 2 drivers, strength-aware
+v0x55cc3fc9fe60_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce7830;  1 drivers, strength-aware
+v0x55cc3fc9ff20_0 .net8 "out", 0 0, RS_0x7f42c07f5a68;  alias, 3 drivers, strength-aware
+v0x55cc3fca0030_0 .net8 "pwr", 0 0, L_0x55cc3fcd8d80;  1 drivers, strength-aware
+S_0x55cc3fca0170 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fc9f750;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd8ee0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce79a0 .functor PMOS 1, L_0x55cc3fcd8ee0, RS_0x7f42c07f5a68, C4<0>, C4<0>;
+L_0x55cc3fcd8e40 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7a80 .functor NMOS 1, L_0x55cc3fcd8e40, RS_0x7f42c07f5a68, C4<0>, C4<0>;
+v0x55cc3fca0350_0 .net8 "gnd", 0 0, L_0x55cc3fcd8e40;  1 drivers, strength-aware
+v0x55cc3fca0430_0 .net8 "in", 0 0, RS_0x7f42c07f5a68;  alias, 3 drivers, strength-aware
+v0x55cc3fca04f0_0 .net8 "out", 0 0, RS_0x7f42c07f53a8;  alias, 2 drivers, strength-aware
+v0x55cc3fca0610_0 .net8 "vdd", 0 0, L_0x55cc3fcd8ee0;  1 drivers, strength-aware
+S_0x55cc3fca0a20 .scope module, "and_b1a1" "and_gate" 4 166, 4 44 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fca1990_0 .net "in1", 0 0, L_0x55cc3fce7600;  1 drivers
+v0x55cc3fca1a30_0 .net8 "in2", 0 0, RS_0x7f42c07f51f8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f5d38 .resolv tri, L_0x55cc3fce70a0, L_0x55cc3fce71b0, L_0x55cc3fce7340;
+v0x55cc3fca1ad0_0 .net8 "nand_out", 0 0, RS_0x7f42c07f5d38;  3 drivers, strength-aware
+v0x55cc3fca1bf0_0 .net8 "out", 0 0, RS_0x7f42c07f5e58;  alias, 2 drivers, strength-aware
+S_0x55cc3fca0ca0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fca0a20;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd8ac0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce70a0 .functor PMOS 1, L_0x55cc3fcd8ac0, L_0x55cc3fce7600, C4<0>, C4<0>;
+L_0x55cc3fce71b0 .functor PMOS 1, L_0x55cc3fcd8ac0, RS_0x7f42c07f51f8, C4<0>, C4<0>;
+L_0x55cc3fcd8a20 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce72d0 .functor NMOS 1, L_0x55cc3fcd8a20, L_0x55cc3fce7600, C4<0>, C4<0>;
+L_0x55cc3fce7340 .functor NMOS 1, L_0x55cc3fce72d0, RS_0x7f42c07f51f8, C4<0>, C4<0>;
+v0x55cc3fca0f10_0 .net8 "gnd", 0 0, L_0x55cc3fcd8a20;  1 drivers, strength-aware
+v0x55cc3fca0ff0_0 .net "in1", 0 0, L_0x55cc3fce7600;  alias, 1 drivers
+v0x55cc3fca10b0_0 .net8 "in2", 0 0, RS_0x7f42c07f51f8;  alias, 2 drivers, strength-aware
+v0x55cc3fca11a0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce72d0;  1 drivers, strength-aware
+v0x55cc3fca1240_0 .net8 "out", 0 0, RS_0x7f42c07f5d38;  alias, 3 drivers, strength-aware
+v0x55cc3fca1350_0 .net8 "pwr", 0 0, L_0x55cc3fcd8ac0;  1 drivers, strength-aware
+S_0x55cc3fca1490 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fca0a20;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd8c20 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7440 .functor PMOS 1, L_0x55cc3fcd8c20, RS_0x7f42c07f5d38, C4<0>, C4<0>;
+L_0x55cc3fcd8b80 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce7520 .functor NMOS 1, L_0x55cc3fcd8b80, RS_0x7f42c07f5d38, C4<0>, C4<0>;
+v0x55cc3fca1670_0 .net8 "gnd", 0 0, L_0x55cc3fcd8b80;  1 drivers, strength-aware
+v0x55cc3fca1750_0 .net8 "in", 0 0, RS_0x7f42c07f5d38;  alias, 3 drivers, strength-aware
+v0x55cc3fca1810_0 .net8 "out", 0 0, RS_0x7f42c07f5e58;  alias, 2 drivers, strength-aware
+v0x55cc3fca18b0_0 .net8 "vdd", 0 0, L_0x55cc3fcd8c20;  1 drivers, strength-aware
+S_0x55cc3fca1cb0 .scope module, "and_combined" "and_gate" 4 152, 4 44 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fca2c00_0 .net8 "in1", 0 0, RS_0x7f42c07f5fd8;  alias, 2 drivers, strength-aware
+v0x55cc3fca2cd0_0 .net8 "in2", 0 0, RS_0x7f42c07f6008;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f6068 .resolv tri, L_0x55cc3fce4110, L_0x55cc3fce4180, L_0x55cc3fce4400;
+v0x55cc3fca2da0_0 .net8 "nand_out", 0 0, RS_0x7f42c07f6068;  3 drivers, strength-aware
+v0x55cc3fca2ec0_0 .net8 "out", 0 0, RS_0x7f42c07f6188;  alias, 2 drivers, strength-aware
+S_0x55cc3fca1ee0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fca1cb0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd7780 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce4110 .functor PMOS 1, L_0x55cc3fcd7780, RS_0x7f42c07f5fd8, C4<0>, C4<0>;
+L_0x55cc3fce4180 .functor PMOS 1, L_0x55cc3fcd7780, RS_0x7f42c07f6008, C4<0>, C4<0>;
+L_0x55cc3fcd76e0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce4280 .functor NMOS 1, L_0x55cc3fcd76e0, RS_0x7f42c07f5fd8, C4<0>, C4<0>;
+L_0x55cc3fce4400 .functor NMOS 1, L_0x55cc3fce4280, RS_0x7f42c07f6008, C4<0>, C4<0>;
+v0x55cc3fca2150_0 .net8 "gnd", 0 0, L_0x55cc3fcd76e0;  1 drivers, strength-aware
+v0x55cc3fca2230_0 .net8 "in1", 0 0, RS_0x7f42c07f5fd8;  alias, 2 drivers, strength-aware
+v0x55cc3fca22f0_0 .net8 "in2", 0 0, RS_0x7f42c07f6008;  alias, 2 drivers, strength-aware
+v0x55cc3fca23c0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce4280;  1 drivers, strength-aware
+v0x55cc3fca2480_0 .net8 "out", 0 0, RS_0x7f42c07f6068;  alias, 3 drivers, strength-aware
+v0x55cc3fca2590_0 .net8 "pwr", 0 0, L_0x55cc3fcd7780;  1 drivers, strength-aware
+S_0x55cc3fca26d0 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fca1cb0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd78e0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce45c0 .functor PMOS 1, L_0x55cc3fcd78e0, RS_0x7f42c07f6068, C4<0>, C4<0>;
+L_0x55cc3fcd7840 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce46a0 .functor NMOS 1, L_0x55cc3fcd7840, RS_0x7f42c07f6068, C4<0>, C4<0>;
+v0x55cc3fca28b0_0 .net8 "gnd", 0 0, L_0x55cc3fcd7840;  1 drivers, strength-aware
+v0x55cc3fca2990_0 .net8 "in", 0 0, RS_0x7f42c07f6068;  alias, 3 drivers, strength-aware
+v0x55cc3fca2a50_0 .net8 "out", 0 0, RS_0x7f42c07f6188;  alias, 2 drivers, strength-aware
+v0x55cc3fca2b20_0 .net8 "vdd", 0 0, L_0x55cc3fcd78e0;  1 drivers, strength-aware
+S_0x55cc3fca2f60 .scope module, "and_out_1" "and_gate" 4 156, 4 44 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fca3ef0_0 .net8 "in1", 0 0, RS_0x7f42c07f6188;  alias, 2 drivers, strength-aware
+v0x55cc3fca3f90_0 .net8 "in2", 0 0, RS_0x7f42c07f6308;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f6368 .resolv tri, L_0x55cc3fce4eb0, L_0x55cc3fce4f20, L_0x55cc3fce51c0;
+v0x55cc3fca4080_0 .net8 "nand_out", 0 0, RS_0x7f42c07f6368;  3 drivers, strength-aware
+v0x55cc3fca41a0_0 .net8 "out", 0 0, RS_0x7f42c07f6488;  2 drivers, strength-aware
+S_0x55cc3fca3190 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fca2f60;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd7d00 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce4eb0 .functor PMOS 1, L_0x55cc3fcd7d00, RS_0x7f42c07f6188, C4<0>, C4<0>;
+L_0x55cc3fce4f20 .functor PMOS 1, L_0x55cc3fcd7d00, RS_0x7f42c07f6308, C4<0>, C4<0>;
+L_0x55cc3fcd7c60 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5040 .functor NMOS 1, L_0x55cc3fcd7c60, RS_0x7f42c07f6188, C4<0>, C4<0>;
+L_0x55cc3fce51c0 .functor NMOS 1, L_0x55cc3fce5040, RS_0x7f42c07f6308, C4<0>, C4<0>;
+v0x55cc3fca3400_0 .net8 "gnd", 0 0, L_0x55cc3fcd7c60;  1 drivers, strength-aware
+v0x55cc3fca34e0_0 .net8 "in1", 0 0, RS_0x7f42c07f6188;  alias, 2 drivers, strength-aware
+v0x55cc3fca35f0_0 .net8 "in2", 0 0, RS_0x7f42c07f6308;  alias, 2 drivers, strength-aware
+v0x55cc3fca3690_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce5040;  1 drivers, strength-aware
+v0x55cc3fca3730_0 .net8 "out", 0 0, RS_0x7f42c07f6368;  alias, 3 drivers, strength-aware
+v0x55cc3fca3840_0 .net8 "pwr", 0 0, L_0x55cc3fcd7d00;  1 drivers, strength-aware
+S_0x55cc3fca3980 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fca2f60;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd7e60 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5380 .functor PMOS 1, L_0x55cc3fcd7e60, RS_0x7f42c07f6368, C4<0>, C4<0>;
+L_0x55cc3fcd7dc0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce54b0 .functor NMOS 1, L_0x55cc3fcd7dc0, RS_0x7f42c07f6368, C4<0>, C4<0>;
+v0x55cc3fca3ba0_0 .net8 "gnd", 0 0, L_0x55cc3fcd7dc0;  1 drivers, strength-aware
+v0x55cc3fca3c80_0 .net8 "in", 0 0, RS_0x7f42c07f6368;  alias, 3 drivers, strength-aware
+v0x55cc3fca3d40_0 .net8 "out", 0 0, RS_0x7f42c07f6488;  alias, 2 drivers, strength-aware
+v0x55cc3fca3e10_0 .net8 "vdd", 0 0, L_0x55cc3fcd7e60;  1 drivers, strength-aware
+S_0x55cc3fca4240 .scope module, "not_a0" "not_gate" 4 160, 4 1 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd8280 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5cd0 .functor PMOS 1, L_0x55cc3fcd8280, L_0x55cc3fce5e40, C4<0>, C4<0>;
+L_0x55cc3fcd81e0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5dd0 .functor NMOS 1, L_0x55cc3fcd81e0, L_0x55cc3fce5e40, C4<0>, C4<0>;
+v0x55cc3fca4460_0 .net8 "gnd", 0 0, L_0x55cc3fcd81e0;  1 drivers, strength-aware
+v0x55cc3fca4540_0 .net "in", 0 0, L_0x55cc3fce5e40;  1 drivers
+v0x55cc3fca4600_0 .net8 "out", 0 0, RS_0x7f42c07f5048;  alias, 2 drivers, strength-aware
+v0x55cc3fca4720_0 .net8 "vdd", 0 0, L_0x55cc3fcd8280;  1 drivers, strength-aware
+S_0x55cc3fca4820 .scope module, "not_a1" "not_gate" 4 161, 4 1 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd83e0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5ee0 .functor PMOS 1, L_0x55cc3fcd83e0, L_0x55cc3fce60f0, C4<0>, C4<0>;
+L_0x55cc3fcd8340 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce5fe0 .functor NMOS 1, L_0x55cc3fcd8340, L_0x55cc3fce60f0, C4<0>, C4<0>;
+v0x55cc3fca4a40_0 .net8 "gnd", 0 0, L_0x55cc3fcd8340;  1 drivers, strength-aware
+v0x55cc3fca4b20_0 .net "in", 0 0, L_0x55cc3fce60f0;  1 drivers
+v0x55cc3fca4be0_0 .net8 "out", 0 0, RS_0x7f42c07f5078;  alias, 2 drivers, strength-aware
+v0x55cc3fca4c80_0 .net8 "vdd", 0 0, L_0x55cc3fcd83e0;  1 drivers, strength-aware
+S_0x55cc3fca4d80 .scope module, "not_b0" "not_gate" 4 162, 4 1 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd8540 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6400 .functor PMOS 1, L_0x55cc3fcd8540, L_0x55cc3fce65c0, C4<0>, C4<0>;
+L_0x55cc3fcd84a0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6500 .functor NMOS 1, L_0x55cc3fcd84a0, L_0x55cc3fce65c0, C4<0>, C4<0>;
+v0x55cc3fca4fa0_0 .net8 "gnd", 0 0, L_0x55cc3fcd84a0;  1 drivers, strength-aware
+v0x55cc3fca5080_0 .net "in", 0 0, L_0x55cc3fce65c0;  1 drivers
+v0x55cc3fca5140_0 .net8 "out", 0 0, RS_0x7f42c07f59d8;  alias, 2 drivers, strength-aware
+v0x55cc3fca5230_0 .net8 "vdd", 0 0, L_0x55cc3fcd8540;  1 drivers, strength-aware
+S_0x55cc3fca5330 .scope module, "not_b1" "not_gate" 4 163, 4 1 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd86a0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6660 .functor PMOS 1, L_0x55cc3fcd86a0, L_0x55cc3fce6870, C4<0>, C4<0>;
+L_0x55cc3fcd8600 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6760 .functor NMOS 1, L_0x55cc3fcd8600, L_0x55cc3fce6870, C4<0>, C4<0>;
+v0x55cc3fca5550_0 .net8 "gnd", 0 0, L_0x55cc3fcd8600;  1 drivers, strength-aware
+v0x55cc3fca5630_0 .net "in", 0 0, L_0x55cc3fce6870;  1 drivers
+v0x55cc3fca56f0_0 .net8 "out", 0 0, RS_0x7f42c07f5a08;  alias, 2 drivers, strength-aware
+v0x55cc3fca57e0_0 .net8 "vdd", 0 0, L_0x55cc3fcd86a0;  1 drivers, strength-aware
+S_0x55cc3fca58e0 .scope module, "or_a_gate" "or_gate" 4 149, 4 55 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fca6870_0 .net "in1", 0 0, L_0x55cc3fce3720;  1 drivers
+v0x55cc3fca6910_0 .net "in2", 0 0, L_0x55cc3fce3850;  1 drivers
+RS_0x7f42c07f6a28 .resolv tri, L_0x55cc3fce3280, L_0x55cc3fce3390, L_0x55cc3fce3490;
+v0x55cc3fca69e0_0 .net8 "nor_out", 0 0, RS_0x7f42c07f6a28;  3 drivers, strength-aware
+v0x55cc3fca6b00_0 .net8 "out", 0 0, RS_0x7f42c07f5fd8;  alias, 2 drivers, strength-aware
+S_0x55cc3fca5b10 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fca58e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd7200 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce31f0 .functor PMOS 1, L_0x55cc3fcd7200, L_0x55cc3fce3720, C4<0>, C4<0>;
+L_0x55cc3fce3280 .functor PMOS 1, L_0x55cc3fce31f0, L_0x55cc3fce3850, C4<0>, C4<0>;
+L_0x55cc3fcd7160 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce3390 .functor NMOS 1, L_0x55cc3fcd7160, L_0x55cc3fce3720, C4<0>, C4<0>;
+L_0x55cc3fce3490 .functor NMOS 1, L_0x55cc3fcd7160, L_0x55cc3fce3850, C4<0>, C4<0>;
+v0x55cc3fca5d80_0 .net8 "gnd", 0 0, L_0x55cc3fcd7160;  1 drivers, strength-aware
+v0x55cc3fca5e60_0 .net "in1", 0 0, L_0x55cc3fce3720;  alias, 1 drivers
+v0x55cc3fca5f20_0 .net "in2", 0 0, L_0x55cc3fce3850;  alias, 1 drivers
+v0x55cc3fca5fc0_0 .net8 "out", 0 0, RS_0x7f42c07f6a28;  alias, 3 drivers, strength-aware
+v0x55cc3fca6080_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce31f0;  1 drivers, strength-aware
+v0x55cc3fca6190_0 .net8 "pwr", 0 0, L_0x55cc3fcd7200;  1 drivers, strength-aware
+S_0x55cc3fca62d0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fca58e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd7360 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce3560 .functor PMOS 1, L_0x55cc3fcd7360, RS_0x7f42c07f6a28, C4<0>, C4<0>;
+L_0x55cc3fcd72c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce3640 .functor NMOS 1, L_0x55cc3fcd72c0, RS_0x7f42c07f6a28, C4<0>, C4<0>;
+v0x55cc3fca64f0_0 .net8 "gnd", 0 0, L_0x55cc3fcd72c0;  1 drivers, strength-aware
+v0x55cc3fca65d0_0 .net8 "in", 0 0, RS_0x7f42c07f6a28;  alias, 3 drivers, strength-aware
+v0x55cc3fca6690_0 .net8 "out", 0 0, RS_0x7f42c07f5fd8;  alias, 2 drivers, strength-aware
+v0x55cc3fca67b0_0 .net8 "vdd", 0 0, L_0x55cc3fcd7360;  1 drivers, strength-aware
+S_0x55cc3fca6bc0 .scope module, "or_ab1_gate" "or_gate" 4 154, 4 55 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fca7b50_0 .net "in1", 0 0, L_0x55cc3fce4ca0;  1 drivers
+v0x55cc3fca7bf0_0 .net "in2", 0 0, L_0x55cc3fce4d40;  1 drivers
+RS_0x7f42c07f6d28 .resolv tri, L_0x55cc3fce4890, L_0x55cc3fce49a0, L_0x55cc3fce4a10;
+v0x55cc3fca7cc0_0 .net8 "nor_out", 0 0, RS_0x7f42c07f6d28;  3 drivers, strength-aware
+v0x55cc3fca7de0_0 .net8 "out", 0 0, RS_0x7f42c07f6308;  alias, 2 drivers, strength-aware
+S_0x55cc3fca6df0 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fca6bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd7a40 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce4780 .functor PMOS 1, L_0x55cc3fcd7a40, L_0x55cc3fce4ca0, C4<0>, C4<0>;
+L_0x55cc3fce4890 .functor PMOS 1, L_0x55cc3fce4780, L_0x55cc3fce4d40, C4<0>, C4<0>;
+L_0x55cc3fcd79a0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce49a0 .functor NMOS 1, L_0x55cc3fcd79a0, L_0x55cc3fce4ca0, C4<0>, C4<0>;
+L_0x55cc3fce4a10 .functor NMOS 1, L_0x55cc3fcd79a0, L_0x55cc3fce4d40, C4<0>, C4<0>;
+v0x55cc3fca7060_0 .net8 "gnd", 0 0, L_0x55cc3fcd79a0;  1 drivers, strength-aware
+v0x55cc3fca7140_0 .net "in1", 0 0, L_0x55cc3fce4ca0;  alias, 1 drivers
+v0x55cc3fca7200_0 .net "in2", 0 0, L_0x55cc3fce4d40;  alias, 1 drivers
+v0x55cc3fca72a0_0 .net8 "out", 0 0, RS_0x7f42c07f6d28;  alias, 3 drivers, strength-aware
+v0x55cc3fca7360_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce4780;  1 drivers, strength-aware
+v0x55cc3fca7470_0 .net8 "pwr", 0 0, L_0x55cc3fcd7a40;  1 drivers, strength-aware
+S_0x55cc3fca75b0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fca6bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd7ba0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce4ae0 .functor PMOS 1, L_0x55cc3fcd7ba0, RS_0x7f42c07f6d28, C4<0>, C4<0>;
+L_0x55cc3fcd7b00 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce4bc0 .functor NMOS 1, L_0x55cc3fcd7b00, RS_0x7f42c07f6d28, C4<0>, C4<0>;
+v0x55cc3fca77d0_0 .net8 "gnd", 0 0, L_0x55cc3fcd7b00;  1 drivers, strength-aware
+v0x55cc3fca78b0_0 .net8 "in", 0 0, RS_0x7f42c07f6d28;  alias, 3 drivers, strength-aware
+v0x55cc3fca7970_0 .net8 "out", 0 0, RS_0x7f42c07f6308;  alias, 2 drivers, strength-aware
+v0x55cc3fca7a90_0 .net8 "vdd", 0 0, L_0x55cc3fcd7ba0;  1 drivers, strength-aware
+S_0x55cc3fca7ea0 .scope module, "or_b_gate" "or_gate" 4 150, 4 55 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fca8e30_0 .net "in1", 0 0, L_0x55cc3fce3eb0;  1 drivers
+v0x55cc3fca8ed0_0 .net "in2", 0 0, L_0x55cc3fce3fe0;  1 drivers
+RS_0x7f42c07f7028 .resolv tri, L_0x55cc3fce3a10, L_0x55cc3fce3b20, L_0x55cc3fce3c20;
+v0x55cc3fca8fa0_0 .net8 "nor_out", 0 0, RS_0x7f42c07f7028;  3 drivers, strength-aware
+v0x55cc3fca90c0_0 .net8 "out", 0 0, RS_0x7f42c07f6008;  alias, 2 drivers, strength-aware
+S_0x55cc3fca80d0 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fca7ea0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd74c0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce3980 .functor PMOS 1, L_0x55cc3fcd74c0, L_0x55cc3fce3eb0, C4<0>, C4<0>;
+L_0x55cc3fce3a10 .functor PMOS 1, L_0x55cc3fce3980, L_0x55cc3fce3fe0, C4<0>, C4<0>;
+L_0x55cc3fcd7420 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce3b20 .functor NMOS 1, L_0x55cc3fcd7420, L_0x55cc3fce3eb0, C4<0>, C4<0>;
+L_0x55cc3fce3c20 .functor NMOS 1, L_0x55cc3fcd7420, L_0x55cc3fce3fe0, C4<0>, C4<0>;
+v0x55cc3fca8340_0 .net8 "gnd", 0 0, L_0x55cc3fcd7420;  1 drivers, strength-aware
+v0x55cc3fca8420_0 .net "in1", 0 0, L_0x55cc3fce3eb0;  alias, 1 drivers
+v0x55cc3fca84e0_0 .net "in2", 0 0, L_0x55cc3fce3fe0;  alias, 1 drivers
+v0x55cc3fca8580_0 .net8 "out", 0 0, RS_0x7f42c07f7028;  alias, 3 drivers, strength-aware
+v0x55cc3fca8640_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce3980;  1 drivers, strength-aware
+v0x55cc3fca8750_0 .net8 "pwr", 0 0, L_0x55cc3fcd74c0;  1 drivers, strength-aware
+S_0x55cc3fca8890 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fca7ea0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd7620 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce3cf0 .functor PMOS 1, L_0x55cc3fcd7620, RS_0x7f42c07f7028, C4<0>, C4<0>;
+L_0x55cc3fcd7580 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce3dd0 .functor NMOS 1, L_0x55cc3fcd7580, RS_0x7f42c07f7028, C4<0>, C4<0>;
+v0x55cc3fca8ab0_0 .net8 "gnd", 0 0, L_0x55cc3fcd7580;  1 drivers, strength-aware
+v0x55cc3fca8b90_0 .net8 "in", 0 0, RS_0x7f42c07f7028;  alias, 3 drivers, strength-aware
+v0x55cc3fca8c50_0 .net8 "out", 0 0, RS_0x7f42c07f6008;  alias, 2 drivers, strength-aware
+v0x55cc3fca8d70_0 .net8 "vdd", 0 0, L_0x55cc3fcd7620;  1 drivers, strength-aware
+S_0x55cc3fca9180 .scope module, "or_out_final" "or_gate" 4 171, 4 55 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcaa110_0 .net8 "in1", 0 0, RS_0x7f42c07f5e58;  alias, 2 drivers, strength-aware
+v0x55cc3fcaa1b0_0 .net8 "in2", 0 0, RS_0x7f42c07f5528;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f72c8 .resolv tri, L_0x55cc3fce81e0, L_0x55cc3fce82a0, L_0x55cc3fce84b0;
+v0x55cc3fcaa270_0 .net8 "nor_out", 0 0, RS_0x7f42c07f72c8;  3 drivers, strength-aware
+v0x55cc3fcaa360_0 .net8 "out", 0 0, RS_0x7f42c07f7418;  alias, 2 drivers, strength-aware
+S_0x55cc3fca93b0 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fca9180;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd9300 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce6b20 .functor PMOS 1, L_0x55cc3fcd9300, RS_0x7f42c07f5e58, C4<0>, C4<0>;
+L_0x55cc3fce81e0 .functor PMOS 1, L_0x55cc3fce6b20, RS_0x7f42c07f5528, C4<0>, C4<0>;
+L_0x55cc3fcd9260 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce82a0 .functor NMOS 1, L_0x55cc3fcd9260, RS_0x7f42c07f5e58, C4<0>, C4<0>;
+L_0x55cc3fce84b0 .functor NMOS 1, L_0x55cc3fcd9260, RS_0x7f42c07f5528, C4<0>, C4<0>;
+v0x55cc3fca9620_0 .net8 "gnd", 0 0, L_0x55cc3fcd9260;  1 drivers, strength-aware
+v0x55cc3fca9700_0 .net8 "in1", 0 0, RS_0x7f42c07f5e58;  alias, 2 drivers, strength-aware
+v0x55cc3fca9810_0 .net8 "in2", 0 0, RS_0x7f42c07f5528;  alias, 2 drivers, strength-aware
+v0x55cc3fca9900_0 .net8 "out", 0 0, RS_0x7f42c07f72c8;  alias, 3 drivers, strength-aware
+v0x55cc3fca99a0_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce6b20;  1 drivers, strength-aware
+v0x55cc3fca9a90_0 .net8 "pwr", 0 0, L_0x55cc3fcd9300;  1 drivers, strength-aware
+S_0x55cc3fca9bd0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fca9180;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd9460 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce8690 .functor PMOS 1, L_0x55cc3fcd9460, RS_0x7f42c07f72c8, C4<0>, C4<0>;
+L_0x55cc3fcd93c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce8770 .functor NMOS 1, L_0x55cc3fcd93c0, RS_0x7f42c07f72c8, C4<0>, C4<0>;
+v0x55cc3fca9df0_0 .net8 "gnd", 0 0, L_0x55cc3fcd93c0;  1 drivers, strength-aware
+v0x55cc3fca9ed0_0 .net8 "in", 0 0, RS_0x7f42c07f72c8;  alias, 3 drivers, strength-aware
+v0x55cc3fca9f90_0 .net8 "out", 0 0, RS_0x7f42c07f7418;  alias, 2 drivers, strength-aware
+v0x55cc3fcaa030_0 .net8 "vdd", 0 0, L_0x55cc3fcd9460;  1 drivers, strength-aware
+S_0x55cc3fcaa420 .scope module, "out_0" "or_gate" 4 172, 4 55 0, S_0x55cc3fc62b50;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcab3b0_0 .net8 "in1", 0 0, RS_0x7f42c07f7418;  alias, 2 drivers, strength-aware
+v0x55cc3fcab450_0 .net8 "in2", 0 0, RS_0x7f42c07f5858;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f7598 .resolv tri, L_0x55cc3fce8910, L_0x55cc3fce89d0, L_0x55cc3fce8b50;
+v0x55cc3fcab510_0 .net8 "nor_out", 0 0, RS_0x7f42c07f7598;  3 drivers, strength-aware
+v0x55cc3fcab630_0 .net8 "out", 0 0, RS_0x7f42c07f76e8;  2 drivers, strength-aware
+S_0x55cc3fcaa650 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcaa420;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd95c0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce8850 .functor PMOS 1, L_0x55cc3fcd95c0, RS_0x7f42c07f7418, C4<0>, C4<0>;
+L_0x55cc3fce8910 .functor PMOS 1, L_0x55cc3fce8850, RS_0x7f42c07f5858, C4<0>, C4<0>;
+L_0x55cc3fcd9520 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce89d0 .functor NMOS 1, L_0x55cc3fcd9520, RS_0x7f42c07f7418, C4<0>, C4<0>;
+L_0x55cc3fce8b50 .functor NMOS 1, L_0x55cc3fcd9520, RS_0x7f42c07f5858, C4<0>, C4<0>;
+v0x55cc3fcaa8c0_0 .net8 "gnd", 0 0, L_0x55cc3fcd9520;  1 drivers, strength-aware
+v0x55cc3fcaa9a0_0 .net8 "in1", 0 0, RS_0x7f42c07f7418;  alias, 2 drivers, strength-aware
+v0x55cc3fcaaab0_0 .net8 "in2", 0 0, RS_0x7f42c07f5858;  alias, 2 drivers, strength-aware
+v0x55cc3fcaaba0_0 .net8 "out", 0 0, RS_0x7f42c07f7598;  alias, 3 drivers, strength-aware
+v0x55cc3fcaac40_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce8850;  1 drivers, strength-aware
+v0x55cc3fcaad30_0 .net8 "pwr", 0 0, L_0x55cc3fcd95c0;  1 drivers, strength-aware
+S_0x55cc3fcaae70 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcaa420;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd9720 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce8d30 .functor PMOS 1, L_0x55cc3fcd9720, RS_0x7f42c07f7598, C4<0>, C4<0>;
+L_0x55cc3fcd9680 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce8e60 .functor NMOS 1, L_0x55cc3fcd9680, RS_0x7f42c07f7598, C4<0>, C4<0>;
+v0x55cc3fcab090_0 .net8 "gnd", 0 0, L_0x55cc3fcd9680;  1 drivers, strength-aware
+v0x55cc3fcab170_0 .net8 "in", 0 0, RS_0x7f42c07f7598;  alias, 3 drivers, strength-aware
+v0x55cc3fcab230_0 .net8 "out", 0 0, RS_0x7f42c07f76e8;  alias, 2 drivers, strength-aware
+v0x55cc3fcab2d0_0 .net8 "vdd", 0 0, L_0x55cc3fcd9720;  1 drivers, strength-aware
+S_0x55cc3fcac880 .scope module, "consensus_to_test" "ternary_consensus" 3 27, 4 175 0, S_0x55cc3fc30ed0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 2 "a";
+    .port_info 1 /INPUT 2 "b";
+    .port_info 2 /OUTPUT 2 "out";
+v0x55cc3fcb9ad0_0 .net "a", 1 0, v0x55cc3fcd2ea0_0;  alias, 1 drivers
+v0x55cc3fcb9b90_0 .net "b", 1 0, v0x55cc3fcd30d0_0;  alias, 1 drivers
+v0x55cc3fcb9c30_0 .net "out", 1 0, L_0x55cc3fced3e0;  alias, 1 drivers
+RS_0x7f42c07f7e68 .resolv tri, L_0x55cc3fcecb50, L_0x55cc3fcecc30;
+v0x55cc3fcb9cd0_0 .net8 "out_1", 0 0, RS_0x7f42c07f7e68;  2 drivers, strength-aware
+RS_0x7f42c07f7cb8 .resolv tri, L_0x55cc3fceaa80, L_0x55cc3fceab60;
+v0x55cc3fcb9e00_0 .net8 "xor_ab1", 0 0, RS_0x7f42c07f7cb8;  2 drivers, strength-aware
+RS_0x7f42c07f7ce8 .resolv tri, L_0x55cc3fcec110, L_0x55cc3fcec1f0;
+v0x55cc3fcb9ea0_0 .net8 "xor_ab2", 0 0, RS_0x7f42c07f7ce8;  2 drivers, strength-aware
+L_0x55cc3fce94d0 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fce9600 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fceac40 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fceadf0 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fcec2d0 .part v0x55cc3fcd2ea0_0, 0, 1;
+L_0x55cc3fcec480 .part v0x55cc3fcd30d0_0, 0, 1;
+L_0x55cc3fced340 .part v0x55cc3fcd2ea0_0, 0, 1;
+RS_0x7f42c07f8168 .resolv tri, L_0x55cc3fced130, L_0x55cc3fced260;
+RS_0x7f42c07f7b38 .resolv tri, L_0x55cc3fce92c0, L_0x55cc3fce93f0;
+L_0x55cc3fced3e0 .concat8 [ 1 1 0 0], RS_0x7f42c07f8168, RS_0x7f42c07f7b38;
+S_0x55cc3fcaca10 .scope module, "and_out_1" "and_gate" 4 184, 4 44 0, S_0x55cc3fcac880;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcad7d0_0 .net "in1", 0 0, L_0x55cc3fce94d0;  1 drivers
+v0x55cc3fcad8a0_0 .net "in2", 0 0, L_0x55cc3fce9600;  1 drivers
+RS_0x7f42c07f7a18 .resolv tri, L_0x55cc3fce8fe0, L_0x55cc3fce9070, L_0x55cc3fce91c0;
+v0x55cc3fcad970_0 .net8 "nand_out", 0 0, RS_0x7f42c07f7a18;  3 drivers, strength-aware
+v0x55cc3fcada40_0 .net8 "out", 0 0, RS_0x7f42c07f7b38;  2 drivers, strength-aware
+S_0x55cc3fcacbe0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcaca10;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd9880 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce8fe0 .functor PMOS 1, L_0x55cc3fcd9880, L_0x55cc3fce94d0, C4<0>, C4<0>;
+L_0x55cc3fce9070 .functor PMOS 1, L_0x55cc3fcd9880, L_0x55cc3fce9600, C4<0>, C4<0>;
+L_0x55cc3fcd97e0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9100 .functor NMOS 1, L_0x55cc3fcd97e0, L_0x55cc3fce94d0, C4<0>, C4<0>;
+L_0x55cc3fce91c0 .functor NMOS 1, L_0x55cc3fce9100, L_0x55cc3fce9600, C4<0>, C4<0>;
+v0x55cc3fcacdb0_0 .net8 "gnd", 0 0, L_0x55cc3fcd97e0;  1 drivers, strength-aware
+v0x55cc3fcace90_0 .net "in1", 0 0, L_0x55cc3fce94d0;  alias, 1 drivers
+v0x55cc3fcacf50_0 .net "in2", 0 0, L_0x55cc3fce9600;  alias, 1 drivers
+v0x55cc3fcacff0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce9100;  1 drivers, strength-aware
+v0x55cc3fcad0b0_0 .net8 "out", 0 0, RS_0x7f42c07f7a18;  alias, 3 drivers, strength-aware
+v0x55cc3fcad170_0 .net8 "pwr", 0 0, L_0x55cc3fcd9880;  1 drivers, strength-aware
+S_0x55cc3fcad2b0 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcaca10;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd99e0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce92c0 .functor PMOS 1, L_0x55cc3fcd99e0, RS_0x7f42c07f7a18, C4<0>, C4<0>;
+L_0x55cc3fcd9940 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce93f0 .functor NMOS 1, L_0x55cc3fcd9940, RS_0x7f42c07f7a18, C4<0>, C4<0>;
+v0x55cc3fcad480_0 .net8 "gnd", 0 0, L_0x55cc3fcd9940;  1 drivers, strength-aware
+v0x55cc3fcad560_0 .net8 "in", 0 0, RS_0x7f42c07f7a18;  alias, 3 drivers, strength-aware
+v0x55cc3fcad620_0 .net8 "out", 0 0, RS_0x7f42c07f7b38;  alias, 2 drivers, strength-aware
+v0x55cc3fcad6f0_0 .net8 "vdd", 0 0, L_0x55cc3fcd99e0;  1 drivers, strength-aware
+S_0x55cc3fcadae0 .scope module, "or_out_01" "or_gate" 4 189, 4 55 0, S_0x55cc3fcac880;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcaea20_0 .net8 "in1", 0 0, RS_0x7f42c07f7cb8;  alias, 2 drivers, strength-aware
+v0x55cc3fcaeaf0_0 .net8 "in2", 0 0, RS_0x7f42c07f7ce8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f7d18 .resolv tri, L_0x55cc3fcec840, L_0x55cc3fceca10, L_0x55cc3fceca80;
+v0x55cc3fcaebc0_0 .net8 "nor_out", 0 0, RS_0x7f42c07f7d18;  3 drivers, strength-aware
+v0x55cc3fcaece0_0 .net8 "out", 0 0, RS_0x7f42c07f7e68;  alias, 2 drivers, strength-aware
+S_0x55cc3fcadcc0 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcadae0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcdb140 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcec670 .functor PMOS 1, L_0x55cc3fcdb140, RS_0x7f42c07f7cb8, C4<0>, C4<0>;
+L_0x55cc3fcec840 .functor PMOS 1, L_0x55cc3fcec670, RS_0x7f42c07f7ce8, C4<0>, C4<0>;
+L_0x55cc3fcdb0a0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceca10 .functor NMOS 1, L_0x55cc3fcdb0a0, RS_0x7f42c07f7cb8, C4<0>, C4<0>;
+L_0x55cc3fceca80 .functor NMOS 1, L_0x55cc3fcdb0a0, RS_0x7f42c07f7ce8, C4<0>, C4<0>;
+v0x55cc3fcadf30_0 .net8 "gnd", 0 0, L_0x55cc3fcdb0a0;  1 drivers, strength-aware
+v0x55cc3fcae010_0 .net8 "in1", 0 0, RS_0x7f42c07f7cb8;  alias, 2 drivers, strength-aware
+v0x55cc3fcae0d0_0 .net8 "in2", 0 0, RS_0x7f42c07f7ce8;  alias, 2 drivers, strength-aware
+v0x55cc3fcae1a0_0 .net8 "out", 0 0, RS_0x7f42c07f7d18;  alias, 3 drivers, strength-aware
+v0x55cc3fcae260_0 .net8 "pmos1_out", 0 0, L_0x55cc3fcec670;  1 drivers, strength-aware
+v0x55cc3fcae370_0 .net8 "pwr", 0 0, L_0x55cc3fcdb140;  1 drivers, strength-aware
+S_0x55cc3fcae4b0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcadae0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcdb2a0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcecb50 .functor PMOS 1, L_0x55cc3fcdb2a0, RS_0x7f42c07f7d18, C4<0>, C4<0>;
+L_0x55cc3fcdb200 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcecc30 .functor NMOS 1, L_0x55cc3fcdb200, RS_0x7f42c07f7d18, C4<0>, C4<0>;
+v0x55cc3fcae6d0_0 .net8 "gnd", 0 0, L_0x55cc3fcdb200;  1 drivers, strength-aware
+v0x55cc3fcae7b0_0 .net8 "in", 0 0, RS_0x7f42c07f7d18;  alias, 3 drivers, strength-aware
+v0x55cc3fcae870_0 .net8 "out", 0 0, RS_0x7f42c07f7e68;  alias, 2 drivers, strength-aware
+v0x55cc3fcae940_0 .net8 "vdd", 0 0, L_0x55cc3fcdb2a0;  1 drivers, strength-aware
+S_0x55cc3fcaed80 .scope module, "out_final" "or_gate" 4 190, 4 55 0, S_0x55cc3fcac880;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcafd20_0 .net "in1", 0 0, L_0x55cc3fced340;  1 drivers
+v0x55cc3fcafdf0_0 .net8 "in2", 0 0, RS_0x7f42c07f7e68;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f8018 .resolv tri, L_0x55cc3fcece20, L_0x55cc3fcecee0, L_0x55cc3fcecf50;
+v0x55cc3fcafe90_0 .net8 "nor_out", 0 0, RS_0x7f42c07f8018;  3 drivers, strength-aware
+v0x55cc3fcaffb0_0 .net8 "out", 0 0, RS_0x7f42c07f8168;  2 drivers, strength-aware
+S_0x55cc3fcaefe0 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcaed80;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcdb400 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcecd10 .functor PMOS 1, L_0x55cc3fcdb400, L_0x55cc3fced340, C4<0>, C4<0>;
+L_0x55cc3fcece20 .functor PMOS 1, L_0x55cc3fcecd10, RS_0x7f42c07f7e68, C4<0>, C4<0>;
+L_0x55cc3fcdb360 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcecee0 .functor NMOS 1, L_0x55cc3fcdb360, L_0x55cc3fced340, C4<0>, C4<0>;
+L_0x55cc3fcecf50 .functor NMOS 1, L_0x55cc3fcdb360, RS_0x7f42c07f7e68, C4<0>, C4<0>;
+v0x55cc3fcaf230_0 .net8 "gnd", 0 0, L_0x55cc3fcdb360;  1 drivers, strength-aware
+v0x55cc3fcaf310_0 .net "in1", 0 0, L_0x55cc3fced340;  alias, 1 drivers
+v0x55cc3fcaf3d0_0 .net8 "in2", 0 0, RS_0x7f42c07f7e68;  alias, 2 drivers, strength-aware
+v0x55cc3fcaf4f0_0 .net8 "out", 0 0, RS_0x7f42c07f8018;  alias, 3 drivers, strength-aware
+v0x55cc3fcaf590_0 .net8 "pmos1_out", 0 0, L_0x55cc3fcecd10;  1 drivers, strength-aware
+v0x55cc3fcaf6a0_0 .net8 "pwr", 0 0, L_0x55cc3fcdb400;  1 drivers, strength-aware
+S_0x55cc3fcaf7e0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcaed80;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcdb560 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fced130 .functor PMOS 1, L_0x55cc3fcdb560, RS_0x7f42c07f8018, C4<0>, C4<0>;
+L_0x55cc3fcdb4c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fced260 .functor NMOS 1, L_0x55cc3fcdb4c0, RS_0x7f42c07f8018, C4<0>, C4<0>;
+v0x55cc3fcafa00_0 .net8 "gnd", 0 0, L_0x55cc3fcdb4c0;  1 drivers, strength-aware
+v0x55cc3fcafae0_0 .net8 "in", 0 0, RS_0x7f42c07f8018;  alias, 3 drivers, strength-aware
+v0x55cc3fcafba0_0 .net8 "out", 0 0, RS_0x7f42c07f8168;  alias, 2 drivers, strength-aware
+v0x55cc3fcafc40_0 .net8 "vdd", 0 0, L_0x55cc3fcdb560;  1 drivers, strength-aware
+S_0x55cc3fcb0070 .scope module, "xor_ab1_gate" "xor_gate" 4 186, 4 66 0, S_0x55cc3fcac880;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+RS_0x7f42c07f8498 .resolv tri, L_0x55cc3fce9e40, L_0x55cc3fce9f20;
+v0x55cc3fcb47d0_0 .net8 "and_out1", 0 0, RS_0x7f42c07f8498;  2 drivers, strength-aware
+RS_0x7f42c07f87c8 .resolv tri, L_0x55cc3fcea350, L_0x55cc3fcea430;
+v0x55cc3fcb4900_0 .net8 "and_out2", 0 0, RS_0x7f42c07f87c8;  2 drivers, strength-aware
+v0x55cc3fcb4a50_0 .net "in1", 0 0, L_0x55cc3fceac40;  1 drivers
+v0x55cc3fcb4af0_0 .net "in2", 0 0, L_0x55cc3fceadf0;  1 drivers
+RS_0x7f42c07f8618 .resolv tri, L_0x55cc3fce9730, L_0x55cc3fce98e0;
+v0x55cc3fcb4b90_0 .net8 "not_in1", 0 0, RS_0x7f42c07f8618;  2 drivers, strength-aware
+RS_0x7f42c07f8318 .resolv tri, L_0x55cc3fce9970, L_0x55cc3fce9b00;
+v0x55cc3fcb4c30_0 .net8 "not_in2", 0 0, RS_0x7f42c07f8318;  2 drivers, strength-aware
+v0x55cc3fcb4cd0_0 .net8 "out", 0 0, RS_0x7f42c07f7cb8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb02a0 .scope module, "and_gate1" "and_gate" 4 82, 4 44 0, S_0x55cc3fcb0070;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcb1270_0 .net "in1", 0 0, L_0x55cc3fceac40;  alias, 1 drivers
+v0x55cc3fcb1340_0 .net8 "in2", 0 0, RS_0x7f42c07f8318;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f8378 .resolv tri, L_0x55cc3fce9b90, L_0x55cc3fce9c00, L_0x55cc3fce9d90;
+v0x55cc3fcb1410_0 .net8 "nand_out", 0 0, RS_0x7f42c07f8378;  3 drivers, strength-aware
+v0x55cc3fcb1530_0 .net8 "out", 0 0, RS_0x7f42c07f8498;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb0510 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcb02a0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd9e00 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9b90 .functor PMOS 1, L_0x55cc3fcd9e00, L_0x55cc3fceac40, C4<0>, C4<0>;
+L_0x55cc3fce9c00 .functor PMOS 1, L_0x55cc3fcd9e00, RS_0x7f42c07f8318, C4<0>, C4<0>;
+L_0x55cc3fcd9d60 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9d20 .functor NMOS 1, L_0x55cc3fcd9d60, L_0x55cc3fceac40, C4<0>, C4<0>;
+L_0x55cc3fce9d90 .functor NMOS 1, L_0x55cc3fce9d20, RS_0x7f42c07f8318, C4<0>, C4<0>;
+v0x55cc3fcb0780_0 .net8 "gnd", 0 0, L_0x55cc3fcd9d60;  1 drivers, strength-aware
+v0x55cc3fcb0860_0 .net "in1", 0 0, L_0x55cc3fceac40;  alias, 1 drivers
+v0x55cc3fcb0920_0 .net8 "in2", 0 0, RS_0x7f42c07f8318;  alias, 2 drivers, strength-aware
+v0x55cc3fcb09f0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce9d20;  1 drivers, strength-aware
+v0x55cc3fcb0ab0_0 .net8 "out", 0 0, RS_0x7f42c07f8378;  alias, 3 drivers, strength-aware
+v0x55cc3fcb0bc0_0 .net8 "pwr", 0 0, L_0x55cc3fcd9e00;  1 drivers, strength-aware
+S_0x55cc3fcb0d00 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcb02a0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd9f60 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9e40 .functor PMOS 1, L_0x55cc3fcd9f60, RS_0x7f42c07f8378, C4<0>, C4<0>;
+L_0x55cc3fcd9ec0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9f20 .functor NMOS 1, L_0x55cc3fcd9ec0, RS_0x7f42c07f8378, C4<0>, C4<0>;
+v0x55cc3fcb0f20_0 .net8 "gnd", 0 0, L_0x55cc3fcd9ec0;  1 drivers, strength-aware
+v0x55cc3fcb1000_0 .net8 "in", 0 0, RS_0x7f42c07f8378;  alias, 3 drivers, strength-aware
+v0x55cc3fcb10c0_0 .net8 "out", 0 0, RS_0x7f42c07f8498;  alias, 2 drivers, strength-aware
+v0x55cc3fcb1190_0 .net8 "vdd", 0 0, L_0x55cc3fcd9f60;  1 drivers, strength-aware
+S_0x55cc3fcb15d0 .scope module, "and_gate2" "and_gate" 4 83, 4 44 0, S_0x55cc3fcb0070;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcb2560_0 .net8 "in1", 0 0, RS_0x7f42c07f8618;  alias, 2 drivers, strength-aware
+v0x55cc3fcb2630_0 .net "in2", 0 0, L_0x55cc3fceadf0;  alias, 1 drivers
+RS_0x7f42c07f86a8 .resolv tri, L_0x55cc3fcea000, L_0x55cc3fcea0c0, L_0x55cc3fcea250;
+v0x55cc3fcb2700_0 .net8 "nand_out", 0 0, RS_0x7f42c07f86a8;  3 drivers, strength-aware
+v0x55cc3fcb2820_0 .net8 "out", 0 0, RS_0x7f42c07f87c8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb1800 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcb15d0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcda0c0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcea000 .functor PMOS 1, L_0x55cc3fcda0c0, RS_0x7f42c07f8618, C4<0>, C4<0>;
+L_0x55cc3fcea0c0 .functor PMOS 1, L_0x55cc3fcda0c0, L_0x55cc3fceadf0, C4<0>, C4<0>;
+L_0x55cc3fcda020 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcea1e0 .functor NMOS 1, L_0x55cc3fcda020, RS_0x7f42c07f8618, C4<0>, C4<0>;
+L_0x55cc3fcea250 .functor NMOS 1, L_0x55cc3fcea1e0, L_0x55cc3fceadf0, C4<0>, C4<0>;
+v0x55cc3fcb1a70_0 .net8 "gnd", 0 0, L_0x55cc3fcda020;  1 drivers, strength-aware
+v0x55cc3fcb1b50_0 .net8 "in1", 0 0, RS_0x7f42c07f8618;  alias, 2 drivers, strength-aware
+v0x55cc3fcb1c10_0 .net "in2", 0 0, L_0x55cc3fceadf0;  alias, 1 drivers
+v0x55cc3fcb1ce0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fcea1e0;  1 drivers, strength-aware
+v0x55cc3fcb1da0_0 .net8 "out", 0 0, RS_0x7f42c07f86a8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb1eb0_0 .net8 "pwr", 0 0, L_0x55cc3fcda0c0;  1 drivers, strength-aware
+S_0x55cc3fcb1ff0 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcb15d0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcda220 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcea350 .functor PMOS 1, L_0x55cc3fcda220, RS_0x7f42c07f86a8, C4<0>, C4<0>;
+L_0x55cc3fcda180 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcea430 .functor NMOS 1, L_0x55cc3fcda180, RS_0x7f42c07f86a8, C4<0>, C4<0>;
+v0x55cc3fcb2210_0 .net8 "gnd", 0 0, L_0x55cc3fcda180;  1 drivers, strength-aware
+v0x55cc3fcb22f0_0 .net8 "in", 0 0, RS_0x7f42c07f86a8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb23b0_0 .net8 "out", 0 0, RS_0x7f42c07f87c8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb2480_0 .net8 "vdd", 0 0, L_0x55cc3fcda220;  1 drivers, strength-aware
+S_0x55cc3fcb28c0 .scope module, "not_gate1" "not_gate" 4 79, 4 1 0, S_0x55cc3fcb0070;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd9b40 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9730 .functor PMOS 1, L_0x55cc3fcd9b40, L_0x55cc3fceac40, C4<0>, C4<0>;
+L_0x55cc3fcd9aa0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce98e0 .functor NMOS 1, L_0x55cc3fcd9aa0, L_0x55cc3fceac40, C4<0>, C4<0>;
+v0x55cc3fcb2b10_0 .net8 "gnd", 0 0, L_0x55cc3fcd9aa0;  1 drivers, strength-aware
+v0x55cc3fcb2bd0_0 .net "in", 0 0, L_0x55cc3fceac40;  alias, 1 drivers
+v0x55cc3fcb2ce0_0 .net8 "out", 0 0, RS_0x7f42c07f8618;  alias, 2 drivers, strength-aware
+v0x55cc3fcb2dd0_0 .net8 "vdd", 0 0, L_0x55cc3fcd9b40;  1 drivers, strength-aware
+S_0x55cc3fcb2eb0 .scope module, "not_gate2" "not_gate" 4 80, 4 1 0, S_0x55cc3fcb0070;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd9ca0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9970 .functor PMOS 1, L_0x55cc3fcd9ca0, L_0x55cc3fceadf0, C4<0>, C4<0>;
+L_0x55cc3fcd9c00 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce9b00 .functor NMOS 1, L_0x55cc3fcd9c00, L_0x55cc3fceadf0, C4<0>, C4<0>;
+v0x55cc3fcb30d0_0 .net8 "gnd", 0 0, L_0x55cc3fcd9c00;  1 drivers, strength-aware
+v0x55cc3fcb31b0_0 .net "in", 0 0, L_0x55cc3fceadf0;  alias, 1 drivers
+v0x55cc3fcb32c0_0 .net8 "out", 0 0, RS_0x7f42c07f8318;  alias, 2 drivers, strength-aware
+v0x55cc3fcb33b0_0 .net8 "vdd", 0 0, L_0x55cc3fcd9ca0;  1 drivers, strength-aware
+S_0x55cc3fcb3490 .scope module, "or_gate1" "or_gate" 4 85, 4 55 0, S_0x55cc3fcb0070;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcb44a0_0 .net8 "in1", 0 0, RS_0x7f42c07f8498;  alias, 2 drivers, strength-aware
+v0x55cc3fcb4540_0 .net8 "in2", 0 0, RS_0x7f42c07f87c8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f8ac8 .resolv tri, L_0x55cc3fcea5d0, L_0x55cc3fcea690, L_0x55cc3fcea8a0;
+v0x55cc3fcb4600_0 .net8 "nor_out", 0 0, RS_0x7f42c07f8ac8;  3 drivers, strength-aware
+v0x55cc3fcb46f0_0 .net8 "out", 0 0, RS_0x7f42c07f7cb8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb3710 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcb3490;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcda380 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcea510 .functor PMOS 1, L_0x55cc3fcda380, RS_0x7f42c07f8498, C4<0>, C4<0>;
+L_0x55cc3fcea5d0 .functor PMOS 1, L_0x55cc3fcea510, RS_0x7f42c07f87c8, C4<0>, C4<0>;
+L_0x55cc3fcda2e0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcea690 .functor NMOS 1, L_0x55cc3fcda2e0, RS_0x7f42c07f8498, C4<0>, C4<0>;
+L_0x55cc3fcea8a0 .functor NMOS 1, L_0x55cc3fcda2e0, RS_0x7f42c07f87c8, C4<0>, C4<0>;
+v0x55cc3fcb3980_0 .net8 "gnd", 0 0, L_0x55cc3fcda2e0;  1 drivers, strength-aware
+v0x55cc3fcb3a60_0 .net8 "in1", 0 0, RS_0x7f42c07f8498;  alias, 2 drivers, strength-aware
+v0x55cc3fcb3b70_0 .net8 "in2", 0 0, RS_0x7f42c07f87c8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb3c60_0 .net8 "out", 0 0, RS_0x7f42c07f8ac8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb3d00_0 .net8 "pmos1_out", 0 0, L_0x55cc3fcea510;  1 drivers, strength-aware
+v0x55cc3fcb3df0_0 .net8 "pwr", 0 0, L_0x55cc3fcda380;  1 drivers, strength-aware
+S_0x55cc3fcb3f30 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcb3490;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcda4e0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceaa80 .functor PMOS 1, L_0x55cc3fcda4e0, RS_0x7f42c07f8ac8, C4<0>, C4<0>;
+L_0x55cc3fcda440 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceab60 .functor NMOS 1, L_0x55cc3fcda440, RS_0x7f42c07f8ac8, C4<0>, C4<0>;
+v0x55cc3fcb4150_0 .net8 "gnd", 0 0, L_0x55cc3fcda440;  1 drivers, strength-aware
+v0x55cc3fcb4230_0 .net8 "in", 0 0, RS_0x7f42c07f8ac8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb42f0_0 .net8 "out", 0 0, RS_0x7f42c07f7cb8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb43e0_0 .net8 "vdd", 0 0, L_0x55cc3fcda4e0;  1 drivers, strength-aware
+S_0x55cc3fcb4e40 .scope module, "xor_ab2_gate" "xor_gate" 4 187, 4 66 0, S_0x55cc3fcac880;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+RS_0x7f42c07f8fa8 .resolv tri, L_0x55cc3fceb4d0, L_0x55cc3fceb5b0;
+v0x55cc3fcb9460_0 .net8 "and_out1", 0 0, RS_0x7f42c07f8fa8;  2 drivers, strength-aware
+RS_0x7f42c07f92d8 .resolv tri, L_0x55cc3fceb9e0, L_0x55cc3fcebac0;
+v0x55cc3fcb9590_0 .net8 "and_out2", 0 0, RS_0x7f42c07f92d8;  2 drivers, strength-aware
+v0x55cc3fcb96e0_0 .net "in1", 0 0, L_0x55cc3fcec2d0;  1 drivers
+v0x55cc3fcb9780_0 .net "in2", 0 0, L_0x55cc3fcec480;  1 drivers
+RS_0x7f42c07f9128 .resolv tri, L_0x55cc3fceafa0, L_0x55cc3fceb010;
+v0x55cc3fcb9820_0 .net8 "not_in1", 0 0, RS_0x7f42c07f9128;  2 drivers, strength-aware
+RS_0x7f42c07f8e28 .resolv tri, L_0x55cc3fceb080, L_0x55cc3fceb0f0;
+v0x55cc3fcb98c0_0 .net8 "not_in2", 0 0, RS_0x7f42c07f8e28;  2 drivers, strength-aware
+v0x55cc3fcb9960_0 .net8 "out", 0 0, RS_0x7f42c07f7ce8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb5020 .scope module, "and_gate1" "and_gate" 4 82, 4 44 0, S_0x55cc3fcb4e40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcb5f90_0 .net "in1", 0 0, L_0x55cc3fcec2d0;  alias, 1 drivers
+v0x55cc3fcb6030_0 .net8 "in2", 0 0, RS_0x7f42c07f8e28;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f8e88 .resolv tri, L_0x55cc3fceb180, L_0x55cc3fceb240, L_0x55cc3fceb3d0;
+v0x55cc3fcb60d0_0 .net8 "nand_out", 0 0, RS_0x7f42c07f8e88;  3 drivers, strength-aware
+v0x55cc3fcb61c0_0 .net8 "out", 0 0, RS_0x7f42c07f8fa8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb5290 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcb5020;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcda900 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb180 .functor PMOS 1, L_0x55cc3fcda900, L_0x55cc3fcec2d0, C4<0>, C4<0>;
+L_0x55cc3fceb240 .functor PMOS 1, L_0x55cc3fcda900, RS_0x7f42c07f8e28, C4<0>, C4<0>;
+L_0x55cc3fcda860 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb360 .functor NMOS 1, L_0x55cc3fcda860, L_0x55cc3fcec2d0, C4<0>, C4<0>;
+L_0x55cc3fceb3d0 .functor NMOS 1, L_0x55cc3fceb360, RS_0x7f42c07f8e28, C4<0>, C4<0>;
+v0x55cc3fcb5500_0 .net8 "gnd", 0 0, L_0x55cc3fcda860;  1 drivers, strength-aware
+v0x55cc3fcb55e0_0 .net "in1", 0 0, L_0x55cc3fcec2d0;  alias, 1 drivers
+v0x55cc3fcb56a0_0 .net8 "in2", 0 0, RS_0x7f42c07f8e28;  alias, 2 drivers, strength-aware
+v0x55cc3fcb5740_0 .net8 "nmos1_out", 0 0, L_0x55cc3fceb360;  1 drivers, strength-aware
+v0x55cc3fcb5800_0 .net8 "out", 0 0, RS_0x7f42c07f8e88;  alias, 3 drivers, strength-aware
+v0x55cc3fcb5910_0 .net8 "pwr", 0 0, L_0x55cc3fcda900;  1 drivers, strength-aware
+S_0x55cc3fcb5a50 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcb5020;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcdaa60 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb4d0 .functor PMOS 1, L_0x55cc3fcdaa60, RS_0x7f42c07f8e88, C4<0>, C4<0>;
+L_0x55cc3fcda9c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb5b0 .functor NMOS 1, L_0x55cc3fcda9c0, RS_0x7f42c07f8e88, C4<0>, C4<0>;
+v0x55cc3fcb5c70_0 .net8 "gnd", 0 0, L_0x55cc3fcda9c0;  1 drivers, strength-aware
+v0x55cc3fcb5d50_0 .net8 "in", 0 0, RS_0x7f42c07f8e88;  alias, 3 drivers, strength-aware
+v0x55cc3fcb5e10_0 .net8 "out", 0 0, RS_0x7f42c07f8fa8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb5eb0_0 .net8 "vdd", 0 0, L_0x55cc3fcdaa60;  1 drivers, strength-aware
+S_0x55cc3fcb6260 .scope module, "and_gate2" "and_gate" 4 83, 4 44 0, S_0x55cc3fcb4e40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcb71f0_0 .net8 "in1", 0 0, RS_0x7f42c07f9128;  alias, 2 drivers, strength-aware
+v0x55cc3fcb72c0_0 .net "in2", 0 0, L_0x55cc3fcec480;  alias, 1 drivers
+RS_0x7f42c07f91b8 .resolv tri, L_0x55cc3fceb690, L_0x55cc3fceb750, L_0x55cc3fceb8e0;
+v0x55cc3fcb7390_0 .net8 "nand_out", 0 0, RS_0x7f42c07f91b8;  3 drivers, strength-aware
+v0x55cc3fcb74b0_0 .net8 "out", 0 0, RS_0x7f42c07f92d8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb6490 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcb6260;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcdabc0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb690 .functor PMOS 1, L_0x55cc3fcdabc0, RS_0x7f42c07f9128, C4<0>, C4<0>;
+L_0x55cc3fceb750 .functor PMOS 1, L_0x55cc3fcdabc0, L_0x55cc3fcec480, C4<0>, C4<0>;
+L_0x55cc3fcdab20 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb870 .functor NMOS 1, L_0x55cc3fcdab20, RS_0x7f42c07f9128, C4<0>, C4<0>;
+L_0x55cc3fceb8e0 .functor NMOS 1, L_0x55cc3fceb870, L_0x55cc3fcec480, C4<0>, C4<0>;
+v0x55cc3fcb6700_0 .net8 "gnd", 0 0, L_0x55cc3fcdab20;  1 drivers, strength-aware
+v0x55cc3fcb67e0_0 .net8 "in1", 0 0, RS_0x7f42c07f9128;  alias, 2 drivers, strength-aware
+v0x55cc3fcb68a0_0 .net "in2", 0 0, L_0x55cc3fcec480;  alias, 1 drivers
+v0x55cc3fcb6970_0 .net8 "nmos1_out", 0 0, L_0x55cc3fceb870;  1 drivers, strength-aware
+v0x55cc3fcb6a30_0 .net8 "out", 0 0, RS_0x7f42c07f91b8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb6b40_0 .net8 "pwr", 0 0, L_0x55cc3fcdabc0;  1 drivers, strength-aware
+S_0x55cc3fcb6c80 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcb6260;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcdad20 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb9e0 .functor PMOS 1, L_0x55cc3fcdad20, RS_0x7f42c07f91b8, C4<0>, C4<0>;
+L_0x55cc3fcdac80 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcebac0 .functor NMOS 1, L_0x55cc3fcdac80, RS_0x7f42c07f91b8, C4<0>, C4<0>;
+v0x55cc3fcb6ea0_0 .net8 "gnd", 0 0, L_0x55cc3fcdac80;  1 drivers, strength-aware
+v0x55cc3fcb6f80_0 .net8 "in", 0 0, RS_0x7f42c07f91b8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb7040_0 .net8 "out", 0 0, RS_0x7f42c07f92d8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb7110_0 .net8 "vdd", 0 0, L_0x55cc3fcdad20;  1 drivers, strength-aware
+S_0x55cc3fcb7550 .scope module, "not_gate1" "not_gate" 4 79, 4 1 0, S_0x55cc3fcb4e40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcda640 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceafa0 .functor PMOS 1, L_0x55cc3fcda640, L_0x55cc3fcec2d0, C4<0>, C4<0>;
+L_0x55cc3fcda5a0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb010 .functor NMOS 1, L_0x55cc3fcda5a0, L_0x55cc3fcec2d0, C4<0>, C4<0>;
+v0x55cc3fcb77a0_0 .net8 "gnd", 0 0, L_0x55cc3fcda5a0;  1 drivers, strength-aware
+v0x55cc3fcb7860_0 .net "in", 0 0, L_0x55cc3fcec2d0;  alias, 1 drivers
+v0x55cc3fcb7970_0 .net8 "out", 0 0, RS_0x7f42c07f9128;  alias, 2 drivers, strength-aware
+v0x55cc3fcb7a60_0 .net8 "vdd", 0 0, L_0x55cc3fcda640;  1 drivers, strength-aware
+S_0x55cc3fcb7b40 .scope module, "not_gate2" "not_gate" 4 80, 4 1 0, S_0x55cc3fcb4e40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcda7a0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb080 .functor PMOS 1, L_0x55cc3fcda7a0, L_0x55cc3fcec480, C4<0>, C4<0>;
+L_0x55cc3fcda700 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fceb0f0 .functor NMOS 1, L_0x55cc3fcda700, L_0x55cc3fcec480, C4<0>, C4<0>;
+v0x55cc3fcb7d60_0 .net8 "gnd", 0 0, L_0x55cc3fcda700;  1 drivers, strength-aware
+v0x55cc3fcb7e40_0 .net "in", 0 0, L_0x55cc3fcec480;  alias, 1 drivers
+v0x55cc3fcb7f50_0 .net8 "out", 0 0, RS_0x7f42c07f8e28;  alias, 2 drivers, strength-aware
+v0x55cc3fcb8040_0 .net8 "vdd", 0 0, L_0x55cc3fcda7a0;  1 drivers, strength-aware
+S_0x55cc3fcb8120 .scope module, "or_gate1" "or_gate" 4 85, 4 55 0, S_0x55cc3fcb4e40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcb9130_0 .net8 "in1", 0 0, RS_0x7f42c07f8fa8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb91d0_0 .net8 "in2", 0 0, RS_0x7f42c07f92d8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f95d8 .resolv tri, L_0x55cc3fcebc60, L_0x55cc3fcebd20, L_0x55cc3fcebf30;
+v0x55cc3fcb9290_0 .net8 "nor_out", 0 0, RS_0x7f42c07f95d8;  3 drivers, strength-aware
+v0x55cc3fcb9380_0 .net8 "out", 0 0, RS_0x7f42c07f7ce8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcb83a0 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcb8120;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcdae80 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcebba0 .functor PMOS 1, L_0x55cc3fcdae80, RS_0x7f42c07f8fa8, C4<0>, C4<0>;
+L_0x55cc3fcebc60 .functor PMOS 1, L_0x55cc3fcebba0, RS_0x7f42c07f92d8, C4<0>, C4<0>;
+L_0x55cc3fcdade0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcebd20 .functor NMOS 1, L_0x55cc3fcdade0, RS_0x7f42c07f8fa8, C4<0>, C4<0>;
+L_0x55cc3fcebf30 .functor NMOS 1, L_0x55cc3fcdade0, RS_0x7f42c07f92d8, C4<0>, C4<0>;
+v0x55cc3fcb8610_0 .net8 "gnd", 0 0, L_0x55cc3fcdade0;  1 drivers, strength-aware
+v0x55cc3fcb86f0_0 .net8 "in1", 0 0, RS_0x7f42c07f8fa8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb8800_0 .net8 "in2", 0 0, RS_0x7f42c07f92d8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb88f0_0 .net8 "out", 0 0, RS_0x7f42c07f95d8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb8990_0 .net8 "pmos1_out", 0 0, L_0x55cc3fcebba0;  1 drivers, strength-aware
+v0x55cc3fcb8a80_0 .net8 "pwr", 0 0, L_0x55cc3fcdae80;  1 drivers, strength-aware
+S_0x55cc3fcb8bc0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcb8120;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcdafe0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcec110 .functor PMOS 1, L_0x55cc3fcdafe0, RS_0x7f42c07f95d8, C4<0>, C4<0>;
+L_0x55cc3fcdaf40 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcec1f0 .functor NMOS 1, L_0x55cc3fcdaf40, RS_0x7f42c07f95d8, C4<0>, C4<0>;
+v0x55cc3fcb8de0_0 .net8 "gnd", 0 0, L_0x55cc3fcdaf40;  1 drivers, strength-aware
+v0x55cc3fcb8ec0_0 .net8 "in", 0 0, RS_0x7f42c07f95d8;  alias, 3 drivers, strength-aware
+v0x55cc3fcb8f80_0 .net8 "out", 0 0, RS_0x7f42c07f7ce8;  alias, 2 drivers, strength-aware
+v0x55cc3fcb9070_0 .net8 "vdd", 0 0, L_0x55cc3fcdafe0;  1 drivers, strength-aware
+S_0x55cc3fcb9fc0 .scope module, "max_to_test" "ternary_max" 3 25, 4 111 0, S_0x55cc3fc30ed0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 2 "a";
+    .port_info 1 /INPUT 2 "b";
+    .port_info 2 /OUTPUT 2 "out";
+v0x55cc3fcc26d0_0 .net "a", 1 0, v0x55cc3fcd2ea0_0;  alias, 1 drivers
+v0x55cc3fcc27e0_0 .net "b", 1 0, v0x55cc3fcd30d0_0;  alias, 1 drivers
+RS_0x7f42c07f99f8 .resolv tri, L_0x55cc3fce1130, L_0x55cc3fce1210;
+v0x55cc3fcc28f0_0 .net8 "or_result_1", 0 0, RS_0x7f42c07f99f8;  2 drivers, strength-aware
+RS_0x7f42c07f9b78 .resolv tri, L_0x55cc3fce17a0, L_0x55cc3fce1880;
+v0x55cc3fcc2990_0 .net8 "or_result_2", 0 0, RS_0x7f42c07f9b78;  2 drivers, strength-aware
+v0x55cc3fcc2a30_0 .net "out", 1 0, L_0x55cc3fce3080;  alias, 1 drivers
+L_0x55cc3fce0d10 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fce0db0 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fce12f0 .part v0x55cc3fcd2ea0_0, 0, 1;
+L_0x55cc3fce1390 .part v0x55cc3fcd30d0_0, 0, 1;
+L_0x55cc3fce1a70 .part L_0x55cc3fce3080, 1, 1;
+RS_0x7f42c07fabf8 .resolv tri, L_0x55cc3fce2f10, L_0x55cc3fce2ff0;
+RS_0x7f42c07f9ea8 .resolv tri, L_0x55cc3fce0b00, L_0x55cc3fce0c30;
+L_0x55cc3fce3080 .concat8 [ 1 1 0 0], RS_0x7f42c07fabf8, RS_0x7f42c07f9ea8;
+S_0x55cc3fcba150 .scope module, "and_out_1" "and_gate" 4 121, 4 44 0, S_0x55cc3fcb9fc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcbb0d0_0 .net "in1", 0 0, L_0x55cc3fce1a70;  1 drivers
+v0x55cc3fcbb1a0_0 .net8 "in2", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07f9a58 .resolv tri, L_0x55cc3fce14c0, L_0x55cc3fce1530, L_0x55cc3fce16a0;
+v0x55cc3fcbb270_0 .net8 "nand_out", 0 0, RS_0x7f42c07f9a58;  3 drivers, strength-aware
+v0x55cc3fcbb390_0 .net8 "out", 0 0, RS_0x7f42c07f9b78;  alias, 2 drivers, strength-aware
+S_0x55cc3fcba3a0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcba150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd6440 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce14c0 .functor PMOS 1, L_0x55cc3fcd6440, L_0x55cc3fce1a70, C4<0>, C4<0>;
+L_0x55cc3fce1530 .functor PMOS 1, L_0x55cc3fcd6440, RS_0x7f42c07f99f8, C4<0>, C4<0>;
+L_0x55cc3fcd63a0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1630 .functor NMOS 1, L_0x55cc3fcd63a0, L_0x55cc3fce1a70, C4<0>, C4<0>;
+L_0x55cc3fce16a0 .functor NMOS 1, L_0x55cc3fce1630, RS_0x7f42c07f99f8, C4<0>, C4<0>;
+v0x55cc3fcba610_0 .net8 "gnd", 0 0, L_0x55cc3fcd63a0;  1 drivers, strength-aware
+v0x55cc3fcba6f0_0 .net "in1", 0 0, L_0x55cc3fce1a70;  alias, 1 drivers
+v0x55cc3fcba7b0_0 .net8 "in2", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+v0x55cc3fcba850_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce1630;  1 drivers, strength-aware
+v0x55cc3fcba910_0 .net8 "out", 0 0, RS_0x7f42c07f9a58;  alias, 3 drivers, strength-aware
+v0x55cc3fcbaa20_0 .net8 "pwr", 0 0, L_0x55cc3fcd6440;  1 drivers, strength-aware
+S_0x55cc3fcbab60 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcba150;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd65a0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce17a0 .functor PMOS 1, L_0x55cc3fcd65a0, RS_0x7f42c07f9a58, C4<0>, C4<0>;
+L_0x55cc3fcd6500 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1880 .functor NMOS 1, L_0x55cc3fcd6500, RS_0x7f42c07f9a58, C4<0>, C4<0>;
+v0x55cc3fcbad80_0 .net8 "gnd", 0 0, L_0x55cc3fcd6500;  1 drivers, strength-aware
+v0x55cc3fcbae60_0 .net8 "in", 0 0, RS_0x7f42c07f9a58;  alias, 3 drivers, strength-aware
+v0x55cc3fcbaf20_0 .net8 "out", 0 0, RS_0x7f42c07f9b78;  alias, 2 drivers, strength-aware
+v0x55cc3fcbaff0_0 .net8 "vdd", 0 0, L_0x55cc3fcd65a0;  1 drivers, strength-aware
+S_0x55cc3fcbb430 .scope module, "or_out_1" "or_gate" 4 119, 4 55 0, S_0x55cc3fcb9fc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcbc3c0_0 .net "in1", 0 0, L_0x55cc3fce0d10;  1 drivers
+v0x55cc3fcbc490_0 .net "in2", 0 0, L_0x55cc3fce0db0;  1 drivers
+RS_0x7f42c07f9d58 .resolv tri, L_0x55cc3fce08b0, L_0x55cc3fce09c0, L_0x55cc3fce0a30;
+v0x55cc3fcbc560_0 .net8 "nor_out", 0 0, RS_0x7f42c07f9d58;  3 drivers, strength-aware
+v0x55cc3fcbc680_0 .net8 "out", 0 0, RS_0x7f42c07f9ea8;  2 drivers, strength-aware
+S_0x55cc3fcbb660 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcbb430;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd5ec0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce0820 .functor PMOS 1, L_0x55cc3fcd5ec0, L_0x55cc3fce0d10, C4<0>, C4<0>;
+L_0x55cc3fce08b0 .functor PMOS 1, L_0x55cc3fce0820, L_0x55cc3fce0db0, C4<0>, C4<0>;
+L_0x55cc3fcd5e20 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce09c0 .functor NMOS 1, L_0x55cc3fcd5e20, L_0x55cc3fce0d10, C4<0>, C4<0>;
+L_0x55cc3fce0a30 .functor NMOS 1, L_0x55cc3fcd5e20, L_0x55cc3fce0db0, C4<0>, C4<0>;
+v0x55cc3fcbb8d0_0 .net8 "gnd", 0 0, L_0x55cc3fcd5e20;  1 drivers, strength-aware
+v0x55cc3fcbb9b0_0 .net "in1", 0 0, L_0x55cc3fce0d10;  alias, 1 drivers
+v0x55cc3fcbba70_0 .net "in2", 0 0, L_0x55cc3fce0db0;  alias, 1 drivers
+v0x55cc3fcbbb40_0 .net8 "out", 0 0, RS_0x7f42c07f9d58;  alias, 3 drivers, strength-aware
+v0x55cc3fcbbc00_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce0820;  1 drivers, strength-aware
+v0x55cc3fcbbd10_0 .net8 "pwr", 0 0, L_0x55cc3fcd5ec0;  1 drivers, strength-aware
+S_0x55cc3fcbbe50 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcbb430;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd6020 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce0b00 .functor PMOS 1, L_0x55cc3fcd6020, RS_0x7f42c07f9d58, C4<0>, C4<0>;
+L_0x55cc3fcd5f80 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce0c30 .functor NMOS 1, L_0x55cc3fcd5f80, RS_0x7f42c07f9d58, C4<0>, C4<0>;
+v0x55cc3fcbc070_0 .net8 "gnd", 0 0, L_0x55cc3fcd5f80;  1 drivers, strength-aware
+v0x55cc3fcbc150_0 .net8 "in", 0 0, RS_0x7f42c07f9d58;  alias, 3 drivers, strength-aware
+v0x55cc3fcbc210_0 .net8 "out", 0 0, RS_0x7f42c07f9ea8;  alias, 2 drivers, strength-aware
+v0x55cc3fcbc2e0_0 .net8 "vdd", 0 0, L_0x55cc3fcd6020;  1 drivers, strength-aware
+S_0x55cc3fcbc720 .scope module, "or_out_2" "or_gate" 4 120, 4 55 0, S_0x55cc3fcb9fc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcbd6f0_0 .net "in1", 0 0, L_0x55cc3fce12f0;  1 drivers
+v0x55cc3fcbd790_0 .net "in2", 0 0, L_0x55cc3fce1390;  1 drivers
+RS_0x7f42c07fa088 .resolv tri, L_0x55cc3fce0ee0, L_0x55cc3fce0ff0, L_0x55cc3fce1060;
+v0x55cc3fcbd860_0 .net8 "nor_out", 0 0, RS_0x7f42c07fa088;  3 drivers, strength-aware
+v0x55cc3fcbd980_0 .net8 "out", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcbc980 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcbc720;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd6180 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce0e50 .functor PMOS 1, L_0x55cc3fcd6180, L_0x55cc3fce12f0, C4<0>, C4<0>;
+L_0x55cc3fce0ee0 .functor PMOS 1, L_0x55cc3fce0e50, L_0x55cc3fce1390, C4<0>, C4<0>;
+L_0x55cc3fcd60e0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce0ff0 .functor NMOS 1, L_0x55cc3fcd60e0, L_0x55cc3fce12f0, C4<0>, C4<0>;
+L_0x55cc3fce1060 .functor NMOS 1, L_0x55cc3fcd60e0, L_0x55cc3fce1390, C4<0>, C4<0>;
+v0x55cc3fcbcbd0_0 .net8 "gnd", 0 0, L_0x55cc3fcd60e0;  1 drivers, strength-aware
+v0x55cc3fcbccb0_0 .net "in1", 0 0, L_0x55cc3fce12f0;  alias, 1 drivers
+v0x55cc3fcbcd70_0 .net "in2", 0 0, L_0x55cc3fce1390;  alias, 1 drivers
+v0x55cc3fcbce40_0 .net8 "out", 0 0, RS_0x7f42c07fa088;  alias, 3 drivers, strength-aware
+v0x55cc3fcbcf00_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce0e50;  1 drivers, strength-aware
+v0x55cc3fcbd010_0 .net8 "pwr", 0 0, L_0x55cc3fcd6180;  1 drivers, strength-aware
+S_0x55cc3fcbd150 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcbc720;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd62e0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1130 .functor PMOS 1, L_0x55cc3fcd62e0, RS_0x7f42c07fa088, C4<0>, C4<0>;
+L_0x55cc3fcd6240 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1210 .functor NMOS 1, L_0x55cc3fcd6240, RS_0x7f42c07fa088, C4<0>, C4<0>;
+v0x55cc3fcbd370_0 .net8 "gnd", 0 0, L_0x55cc3fcd6240;  1 drivers, strength-aware
+v0x55cc3fcbd450_0 .net8 "in", 0 0, RS_0x7f42c07fa088;  alias, 3 drivers, strength-aware
+v0x55cc3fcbd510_0 .net8 "out", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+v0x55cc3fcbd630_0 .net8 "vdd", 0 0, L_0x55cc3fcd62e0;  1 drivers, strength-aware
+S_0x55cc3fcbda40 .scope module, "xor_final" "xor_gate" 4 122, 4 66 0, S_0x55cc3fcb9fc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+RS_0x7f42c07fa4a8 .resolv tri, L_0x55cc3fce21d0, L_0x55cc3fce22b0;
+v0x55cc3fcc20f0_0 .net8 "and_out1", 0 0, RS_0x7f42c07fa4a8;  2 drivers, strength-aware
+RS_0x7f42c07fa7a8 .resolv tri, L_0x55cc3fce28f0, L_0x55cc3fce29d0;
+v0x55cc3fcc2220_0 .net8 "and_out2", 0 0, RS_0x7f42c07fa7a8;  2 drivers, strength-aware
+v0x55cc3fcc2370_0 .net8 "in1", 0 0, RS_0x7f42c07f9b78;  alias, 2 drivers, strength-aware
+v0x55cc3fcc2410_0 .net8 "in2", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fa628 .resolv tri, L_0x55cc3fce1b10, L_0x55cc3fce1c10;
+v0x55cc3fcc24b0_0 .net8 "not_in1", 0 0, RS_0x7f42c07fa628;  2 drivers, strength-aware
+RS_0x7f42c07fa328 .resolv tri, L_0x55cc3fce1ca0, L_0x55cc3fce1da0;
+v0x55cc3fcc2550_0 .net8 "not_in2", 0 0, RS_0x7f42c07fa328;  2 drivers, strength-aware
+v0x55cc3fcc25f0_0 .net8 "out", 0 0, RS_0x7f42c07fabf8;  2 drivers, strength-aware
+S_0x55cc3fcbdc70 .scope module, "and_gate1" "and_gate" 4 82, 4 44 0, S_0x55cc3fcbda40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcbec10_0 .net8 "in1", 0 0, RS_0x7f42c07f9b78;  alias, 2 drivers, strength-aware
+v0x55cc3fcbecb0_0 .net8 "in2", 0 0, RS_0x7f42c07fa328;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fa388 .resolv tri, L_0x55cc3fce1e80, L_0x55cc3fce1f40, L_0x55cc3fce20d0;
+v0x55cc3fcbeda0_0 .net8 "nand_out", 0 0, RS_0x7f42c07fa388;  3 drivers, strength-aware
+v0x55cc3fcbeec0_0 .net8 "out", 0 0, RS_0x7f42c07fa4a8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcbdee0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcbdc70;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd69c0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1e80 .functor PMOS 1, L_0x55cc3fcd69c0, RS_0x7f42c07f9b78, C4<0>, C4<0>;
+L_0x55cc3fce1f40 .functor PMOS 1, L_0x55cc3fcd69c0, RS_0x7f42c07fa328, C4<0>, C4<0>;
+L_0x55cc3fcd6920 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce2060 .functor NMOS 1, L_0x55cc3fcd6920, RS_0x7f42c07f9b78, C4<0>, C4<0>;
+L_0x55cc3fce20d0 .functor NMOS 1, L_0x55cc3fce2060, RS_0x7f42c07fa328, C4<0>, C4<0>;
+v0x55cc3fcbe150_0 .net8 "gnd", 0 0, L_0x55cc3fcd6920;  1 drivers, strength-aware
+v0x55cc3fcbe230_0 .net8 "in1", 0 0, RS_0x7f42c07f9b78;  alias, 2 drivers, strength-aware
+v0x55cc3fcbe340_0 .net8 "in2", 0 0, RS_0x7f42c07fa328;  alias, 2 drivers, strength-aware
+v0x55cc3fcbe3e0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce2060;  1 drivers, strength-aware
+v0x55cc3fcbe480_0 .net8 "out", 0 0, RS_0x7f42c07fa388;  alias, 3 drivers, strength-aware
+v0x55cc3fcbe590_0 .net8 "pwr", 0 0, L_0x55cc3fcd69c0;  1 drivers, strength-aware
+S_0x55cc3fcbe6d0 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcbdc70;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd6b20 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce21d0 .functor PMOS 1, L_0x55cc3fcd6b20, RS_0x7f42c07fa388, C4<0>, C4<0>;
+L_0x55cc3fcd6a80 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce22b0 .functor NMOS 1, L_0x55cc3fcd6a80, RS_0x7f42c07fa388, C4<0>, C4<0>;
+v0x55cc3fcbe8f0_0 .net8 "gnd", 0 0, L_0x55cc3fcd6a80;  1 drivers, strength-aware
+v0x55cc3fcbe9d0_0 .net8 "in", 0 0, RS_0x7f42c07fa388;  alias, 3 drivers, strength-aware
+v0x55cc3fcbea90_0 .net8 "out", 0 0, RS_0x7f42c07fa4a8;  alias, 2 drivers, strength-aware
+v0x55cc3fcbeb30_0 .net8 "vdd", 0 0, L_0x55cc3fcd6b20;  1 drivers, strength-aware
+S_0x55cc3fcbef60 .scope module, "and_gate2" "and_gate" 4 83, 4 44 0, S_0x55cc3fcbda40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcbff10_0 .net8 "in1", 0 0, RS_0x7f42c07fa628;  alias, 2 drivers, strength-aware
+v0x55cc3fcbffe0_0 .net8 "in2", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fa688 .resolv tri, L_0x55cc3fce2390, L_0x55cc3fce2450, L_0x55cc3fce25e0;
+v0x55cc3fcc0080_0 .net8 "nand_out", 0 0, RS_0x7f42c07fa688;  3 drivers, strength-aware
+v0x55cc3fcc01a0_0 .net8 "out", 0 0, RS_0x7f42c07fa7a8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcbf190 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcbef60;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd6c80 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce2390 .functor PMOS 1, L_0x55cc3fcd6c80, RS_0x7f42c07fa628, C4<0>, C4<0>;
+L_0x55cc3fce2450 .functor PMOS 1, L_0x55cc3fcd6c80, RS_0x7f42c07f99f8, C4<0>, C4<0>;
+L_0x55cc3fcd6be0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce2570 .functor NMOS 1, L_0x55cc3fcd6be0, RS_0x7f42c07fa628, C4<0>, C4<0>;
+L_0x55cc3fce25e0 .functor NMOS 1, L_0x55cc3fce2570, RS_0x7f42c07f99f8, C4<0>, C4<0>;
+v0x55cc3fcbf400_0 .net8 "gnd", 0 0, L_0x55cc3fcd6be0;  1 drivers, strength-aware
+v0x55cc3fcbf4e0_0 .net8 "in1", 0 0, RS_0x7f42c07fa628;  alias, 2 drivers, strength-aware
+v0x55cc3fcbf5a0_0 .net8 "in2", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+v0x55cc3fcbf700_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce2570;  1 drivers, strength-aware
+v0x55cc3fcbf7a0_0 .net8 "out", 0 0, RS_0x7f42c07fa688;  alias, 3 drivers, strength-aware
+v0x55cc3fcbf860_0 .net8 "pwr", 0 0, L_0x55cc3fcd6c80;  1 drivers, strength-aware
+S_0x55cc3fcbf9a0 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcbef60;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd6de0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce28f0 .functor PMOS 1, L_0x55cc3fcd6de0, RS_0x7f42c07fa688, C4<0>, C4<0>;
+L_0x55cc3fcd6d40 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce29d0 .functor NMOS 1, L_0x55cc3fcd6d40, RS_0x7f42c07fa688, C4<0>, C4<0>;
+v0x55cc3fcbfbc0_0 .net8 "gnd", 0 0, L_0x55cc3fcd6d40;  1 drivers, strength-aware
+v0x55cc3fcbfca0_0 .net8 "in", 0 0, RS_0x7f42c07fa688;  alias, 3 drivers, strength-aware
+v0x55cc3fcbfd60_0 .net8 "out", 0 0, RS_0x7f42c07fa7a8;  alias, 2 drivers, strength-aware
+v0x55cc3fcbfe30_0 .net8 "vdd", 0 0, L_0x55cc3fcd6de0;  1 drivers, strength-aware
+S_0x55cc3fcc0260 .scope module, "not_gate1" "not_gate" 4 79, 4 1 0, S_0x55cc3fcbda40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd6700 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1b10 .functor PMOS 1, L_0x55cc3fcd6700, RS_0x7f42c07f9b78, C4<0>, C4<0>;
+L_0x55cc3fcd6660 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1c10 .functor NMOS 1, L_0x55cc3fcd6660, RS_0x7f42c07f9b78, C4<0>, C4<0>;
+v0x55cc3fcc04b0_0 .net8 "gnd", 0 0, L_0x55cc3fcd6660;  1 drivers, strength-aware
+v0x55cc3fcc0570_0 .net8 "in", 0 0, RS_0x7f42c07f9b78;  alias, 2 drivers, strength-aware
+v0x55cc3fcc06c0_0 .net8 "out", 0 0, RS_0x7f42c07fa628;  alias, 2 drivers, strength-aware
+v0x55cc3fcc0790_0 .net8 "vdd", 0 0, L_0x55cc3fcd6700;  1 drivers, strength-aware
+S_0x55cc3fcc0870 .scope module, "not_gate2" "not_gate" 4 80, 4 1 0, S_0x55cc3fcbda40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd6860 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1ca0 .functor PMOS 1, L_0x55cc3fcd6860, RS_0x7f42c07f99f8, C4<0>, C4<0>;
+L_0x55cc3fcd67c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce1da0 .functor NMOS 1, L_0x55cc3fcd67c0, RS_0x7f42c07f99f8, C4<0>, C4<0>;
+v0x55cc3fcc0a90_0 .net8 "gnd", 0 0, L_0x55cc3fcd67c0;  1 drivers, strength-aware
+v0x55cc3fcc0b70_0 .net8 "in", 0 0, RS_0x7f42c07f99f8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc0c30_0 .net8 "out", 0 0, RS_0x7f42c07fa328;  alias, 2 drivers, strength-aware
+v0x55cc3fcc0d20_0 .net8 "vdd", 0 0, L_0x55cc3fcd6860;  1 drivers, strength-aware
+S_0x55cc3fcc0e00 .scope module, "or_gate1" "or_gate" 4 85, 4 55 0, S_0x55cc3fcbda40;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcc1de0_0 .net8 "in1", 0 0, RS_0x7f42c07fa4a8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc1e80_0 .net8 "in2", 0 0, RS_0x7f42c07fa7a8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07faaa8 .resolv tri, L_0x55cc3fce2b70, L_0x55cc3fce2c30, L_0x55cc3fce2d30;
+v0x55cc3fcc1f40_0 .net8 "nor_out", 0 0, RS_0x7f42c07faaa8;  3 drivers, strength-aware
+v0x55cc3fcc2030_0 .net8 "out", 0 0, RS_0x7f42c07fabf8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcc1080 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcc0e00;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd6f40 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce2ab0 .functor PMOS 1, L_0x55cc3fcd6f40, RS_0x7f42c07fa4a8, C4<0>, C4<0>;
+L_0x55cc3fce2b70 .functor PMOS 1, L_0x55cc3fce2ab0, RS_0x7f42c07fa7a8, C4<0>, C4<0>;
+L_0x55cc3fcd6ea0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce2c30 .functor NMOS 1, L_0x55cc3fcd6ea0, RS_0x7f42c07fa4a8, C4<0>, C4<0>;
+L_0x55cc3fce2d30 .functor NMOS 1, L_0x55cc3fcd6ea0, RS_0x7f42c07fa7a8, C4<0>, C4<0>;
+v0x55cc3fcc12f0_0 .net8 "gnd", 0 0, L_0x55cc3fcd6ea0;  1 drivers, strength-aware
+v0x55cc3fcc13d0_0 .net8 "in1", 0 0, RS_0x7f42c07fa4a8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc14e0_0 .net8 "in2", 0 0, RS_0x7f42c07fa7a8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc15d0_0 .net8 "out", 0 0, RS_0x7f42c07faaa8;  alias, 3 drivers, strength-aware
+v0x55cc3fcc1670_0 .net8 "pmos1_out", 0 0, L_0x55cc3fce2ab0;  1 drivers, strength-aware
+v0x55cc3fcc1760_0 .net8 "pwr", 0 0, L_0x55cc3fcd6f40;  1 drivers, strength-aware
+S_0x55cc3fcc18a0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcc0e00;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd70a0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce2f10 .functor PMOS 1, L_0x55cc3fcd70a0, RS_0x7f42c07faaa8, C4<0>, C4<0>;
+L_0x55cc3fcd7000 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce2ff0 .functor NMOS 1, L_0x55cc3fcd7000, RS_0x7f42c07faaa8, C4<0>, C4<0>;
+v0x55cc3fcc1ac0_0 .net8 "gnd", 0 0, L_0x55cc3fcd7000;  1 drivers, strength-aware
+v0x55cc3fcc1ba0_0 .net8 "in", 0 0, RS_0x7f42c07faaa8;  alias, 3 drivers, strength-aware
+v0x55cc3fcc1c60_0 .net8 "out", 0 0, RS_0x7f42c07fabf8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc1d00_0 .net8 "vdd", 0 0, L_0x55cc3fcd70a0;  1 drivers, strength-aware
+S_0x55cc3fcc2bc0 .scope module, "min_to_test" "ternary_min" 3 24, 4 88 0, S_0x55cc3fc30ed0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 2 "a";
+    .port_info 1 /INPUT 2 "b";
+    .port_info 2 /OUTPUT 2 "out";
+v0x55cc3fcd1e50_0 .net "a", 1 0, v0x55cc3fcd2ea0_0;  alias, 1 drivers
+RS_0x7f42c07fb078 .resolv tri, L_0x55cc3fcdfed0, L_0x55cc3fcdffb0;
+v0x55cc3fcd1f10_0 .net8 "and_result", 0 0, RS_0x7f42c07fb078;  2 drivers, strength-aware
+v0x55cc3fcd2060_0 .net "b", 1 0, v0x55cc3fcd30d0_0;  alias, 1 drivers
+RS_0x7f42c07fb858 .resolv tri, L_0x55cc3fcdbe60, L_0x55cc3fcdbf80;
+v0x55cc3fcd2100_0 .net8 "not_a1", 0 0, RS_0x7f42c07fb858;  2 drivers, strength-aware
+RS_0x7f42c07fb978 .resolv tri, L_0x55cc3fcdc090, L_0x55cc3fcdc190;
+v0x55cc3fcd21a0_0 .net8 "not_b1", 0 0, RS_0x7f42c07fb978;  2 drivers, strength-aware
+RS_0x7f42c07faec8 .resolv tri, L_0x55cc3fcdc670, L_0x55cc3fcdc750;
+v0x55cc3fcd2240_0 .net8 "or_ab", 0 0, RS_0x7f42c07faec8;  2 drivers, strength-aware
+v0x55cc3fcd2370_0 .net "out", 1 0, L_0x55cc3fce0780;  alias, 1 drivers
+RS_0x7f42c07faef8 .resolv tri, L_0x55cc3fcddc00, L_0x55cc3fcddce0;
+v0x55cc3fcd2430_0 .net8 "xor_a1a0", 0 0, RS_0x7f42c07faef8;  2 drivers, strength-aware
+RS_0x7f42c07fb528 .resolv tri, L_0x55cc3fcdf370, L_0x55cc3fcdf450;
+v0x55cc3fcd24d0_0 .net8 "xor_b1b0", 0 0, RS_0x7f42c07fb528;  2 drivers, strength-aware
+L_0x55cc3fcdbc00 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fcdbd30 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fcdbff0 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fcdc2a0 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fcdddc0 .part v0x55cc3fcd2ea0_0, 1, 1;
+L_0x55cc3fcddf70 .part v0x55cc3fcd2ea0_0, 0, 1;
+L_0x55cc3fcdf530 .part v0x55cc3fcd30d0_0, 1, 1;
+L_0x55cc3fcdf6e0 .part v0x55cc3fcd30d0_0, 0, 1;
+RS_0x7f42c07fb6a8 .resolv tri, L_0x55cc3fce0570, L_0x55cc3fce06a0;
+RS_0x7f42c07fb3a8 .resolv tri, L_0x55cc3fcdb9f0, L_0x55cc3fcdbb20;
+L_0x55cc3fce0780 .concat8 [ 1 1 0 0], RS_0x7f42c07fb6a8, RS_0x7f42c07fb3a8;
+S_0x55cc3fcc2df0 .scope module, "and_out_0" "and_gate" 4 107, 4 44 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcc3d60_0 .net8 "in1", 0 0, RS_0x7f42c07faec8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc3e00_0 .net8 "in2", 0 0, RS_0x7f42c07faef8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07faf58 .resolv tri, L_0x55cc3fcdf9f0, L_0x55cc3fcdfab0, L_0x55cc3fcdfdd0;
+v0x55cc3fcc3ea0_0 .net8 "nand_out", 0 0, RS_0x7f42c07faf58;  3 drivers, strength-aware
+v0x55cc3fcc3fc0_0 .net8 "out", 0 0, RS_0x7f42c07fb078;  alias, 2 drivers, strength-aware
+S_0x55cc3fcc3060 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcc2df0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd5940 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdf9f0 .functor PMOS 1, L_0x55cc3fcd5940, RS_0x7f42c07faec8, C4<0>, C4<0>;
+L_0x55cc3fcdfab0 .functor PMOS 1, L_0x55cc3fcd5940, RS_0x7f42c07faef8, C4<0>, C4<0>;
+L_0x55cc3fcd58a0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdfc50 .functor NMOS 1, L_0x55cc3fcd58a0, RS_0x7f42c07faec8, C4<0>, C4<0>;
+L_0x55cc3fcdfdd0 .functor NMOS 1, L_0x55cc3fcdfc50, RS_0x7f42c07faef8, C4<0>, C4<0>;
+v0x55cc3fcc32d0_0 .net8 "gnd", 0 0, L_0x55cc3fcd58a0;  1 drivers, strength-aware
+v0x55cc3fcc33b0_0 .net8 "in1", 0 0, RS_0x7f42c07faec8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc3470_0 .net8 "in2", 0 0, RS_0x7f42c07faef8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc3510_0 .net8 "nmos1_out", 0 0, L_0x55cc3fcdfc50;  1 drivers, strength-aware
+v0x55cc3fcc35d0_0 .net8 "out", 0 0, RS_0x7f42c07faf58;  alias, 3 drivers, strength-aware
+v0x55cc3fcc36e0_0 .net8 "pwr", 0 0, L_0x55cc3fcd5940;  1 drivers, strength-aware
+S_0x55cc3fcc3820 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcc2df0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd5aa0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdfed0 .functor PMOS 1, L_0x55cc3fcd5aa0, RS_0x7f42c07faf58, C4<0>, C4<0>;
+L_0x55cc3fcd5a00 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdffb0 .functor NMOS 1, L_0x55cc3fcd5a00, RS_0x7f42c07faf58, C4<0>, C4<0>;
+v0x55cc3fcc3a40_0 .net8 "gnd", 0 0, L_0x55cc3fcd5a00;  1 drivers, strength-aware
+v0x55cc3fcc3b20_0 .net8 "in", 0 0, RS_0x7f42c07faf58;  alias, 3 drivers, strength-aware
+v0x55cc3fcc3be0_0 .net8 "out", 0 0, RS_0x7f42c07fb078;  alias, 2 drivers, strength-aware
+v0x55cc3fcc3c80_0 .net8 "vdd", 0 0, L_0x55cc3fcd5aa0;  1 drivers, strength-aware
+S_0x55cc3fcc4060 .scope module, "and_out_1" "and_gate" 4 100, 4 44 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcc4ff0_0 .net "in1", 0 0, L_0x55cc3fcdbc00;  1 drivers
+v0x55cc3fcc50c0_0 .net "in2", 0 0, L_0x55cc3fcdbd30;  1 drivers
+RS_0x7f42c07fb288 .resolv tri, L_0x55cc3fcdb620, L_0x55cc3fcdb6e0, L_0x55cc3fcdb8f0;
+v0x55cc3fcc5190_0 .net8 "nand_out", 0 0, RS_0x7f42c07fb288;  3 drivers, strength-aware
+v0x55cc3fcc52b0_0 .net8 "out", 0 0, RS_0x7f42c07fb3a8;  2 drivers, strength-aware
+S_0x55cc3fcc4290 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcc4060;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd3b60 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdb620 .functor PMOS 1, L_0x55cc3fcd3b60, L_0x55cc3fcdbc00, C4<0>, C4<0>;
+L_0x55cc3fcdb6e0 .functor PMOS 1, L_0x55cc3fcd3b60, L_0x55cc3fcdbd30, C4<0>, C4<0>;
+L_0x55cc3fcd3ad0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdb830 .functor NMOS 1, L_0x55cc3fcd3ad0, L_0x55cc3fcdbc00, C4<0>, C4<0>;
+L_0x55cc3fcdb8f0 .functor NMOS 1, L_0x55cc3fcdb830, L_0x55cc3fcdbd30, C4<0>, C4<0>;
+v0x55cc3fcc4500_0 .net8 "gnd", 0 0, L_0x55cc3fcd3ad0;  1 drivers, strength-aware
+v0x55cc3fcc45e0_0 .net "in1", 0 0, L_0x55cc3fcdbc00;  alias, 1 drivers
+v0x55cc3fcc46a0_0 .net "in2", 0 0, L_0x55cc3fcdbd30;  alias, 1 drivers
+v0x55cc3fcc4770_0 .net8 "nmos1_out", 0 0, L_0x55cc3fcdb830;  1 drivers, strength-aware
+v0x55cc3fcc4830_0 .net8 "out", 0 0, RS_0x7f42c07fb288;  alias, 3 drivers, strength-aware
+v0x55cc3fcc4940_0 .net8 "pwr", 0 0, L_0x55cc3fcd3b60;  1 drivers, strength-aware
+S_0x55cc3fcc4a80 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcc4060;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd3c60 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdb9f0 .functor PMOS 1, L_0x55cc3fcd3c60, RS_0x7f42c07fb288, C4<0>, C4<0>;
+L_0x55cc3fcd3bf0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdbb20 .functor NMOS 1, L_0x55cc3fcd3bf0, RS_0x7f42c07fb288, C4<0>, C4<0>;
+v0x55cc3fcc4ca0_0 .net8 "gnd", 0 0, L_0x55cc3fcd3bf0;  1 drivers, strength-aware
+v0x55cc3fcc4d80_0 .net8 "in", 0 0, RS_0x7f42c07fb288;  alias, 3 drivers, strength-aware
+v0x55cc3fcc4e40_0 .net8 "out", 0 0, RS_0x7f42c07fb3a8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc4f10_0 .net8 "vdd", 0 0, L_0x55cc3fcd3c60;  1 drivers, strength-aware
+S_0x55cc3fcc5350 .scope module, "and_out_final" "and_gate" 4 108, 4 44 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcc62f0_0 .net8 "in1", 0 0, RS_0x7f42c07fb078;  alias, 2 drivers, strength-aware
+v0x55cc3fcc6390_0 .net8 "in2", 0 0, RS_0x7f42c07fb528;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fb588 .resolv tri, L_0x55cc3fce0090, L_0x55cc3fce0150, L_0x55cc3fce0470;
+v0x55cc3fcc6480_0 .net8 "nand_out", 0 0, RS_0x7f42c07fb588;  3 drivers, strength-aware
+v0x55cc3fcc65a0_0 .net8 "out", 0 0, RS_0x7f42c07fb6a8;  2 drivers, strength-aware
+S_0x55cc3fcc55b0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcc5350;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd5c00 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce0090 .functor PMOS 1, L_0x55cc3fcd5c00, RS_0x7f42c07fb078, C4<0>, C4<0>;
+L_0x55cc3fce0150 .functor PMOS 1, L_0x55cc3fcd5c00, RS_0x7f42c07fb528, C4<0>, C4<0>;
+L_0x55cc3fcd5b60 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce02f0 .functor NMOS 1, L_0x55cc3fcd5b60, RS_0x7f42c07fb078, C4<0>, C4<0>;
+L_0x55cc3fce0470 .functor NMOS 1, L_0x55cc3fce02f0, RS_0x7f42c07fb528, C4<0>, C4<0>;
+v0x55cc3fcc5800_0 .net8 "gnd", 0 0, L_0x55cc3fcd5b60;  1 drivers, strength-aware
+v0x55cc3fcc58e0_0 .net8 "in1", 0 0, RS_0x7f42c07fb078;  alias, 2 drivers, strength-aware
+v0x55cc3fcc59f0_0 .net8 "in2", 0 0, RS_0x7f42c07fb528;  alias, 2 drivers, strength-aware
+v0x55cc3fcc5a90_0 .net8 "nmos1_out", 0 0, L_0x55cc3fce02f0;  1 drivers, strength-aware
+v0x55cc3fcc5b30_0 .net8 "out", 0 0, RS_0x7f42c07fb588;  alias, 3 drivers, strength-aware
+v0x55cc3fcc5c40_0 .net8 "pwr", 0 0, L_0x55cc3fcd5c00;  1 drivers, strength-aware
+S_0x55cc3fcc5d80 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcc5350;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd5d60 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce0570 .functor PMOS 1, L_0x55cc3fcd5d60, RS_0x7f42c07fb588, C4<0>, C4<0>;
+L_0x55cc3fcd5cc0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fce06a0 .functor NMOS 1, L_0x55cc3fcd5cc0, RS_0x7f42c07fb588, C4<0>, C4<0>;
+v0x55cc3fcc5fa0_0 .net8 "gnd", 0 0, L_0x55cc3fcd5cc0;  1 drivers, strength-aware
+v0x55cc3fcc6080_0 .net8 "in", 0 0, RS_0x7f42c07fb588;  alias, 3 drivers, strength-aware
+v0x55cc3fcc6140_0 .net8 "out", 0 0, RS_0x7f42c07fb6a8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc6210_0 .net8 "vdd", 0 0, L_0x55cc3fcd5d60;  1 drivers, strength-aware
+S_0x55cc3fcc6640 .scope module, "nota_1" "not_gate" 4 102, 4 1 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd3dc0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdbe60 .functor PMOS 1, L_0x55cc3fcd3dc0, L_0x55cc3fcdbff0, C4<0>, C4<0>;
+L_0x55cc3fcd3d20 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdbf80 .functor NMOS 1, L_0x55cc3fcd3d20, L_0x55cc3fcdbff0, C4<0>, C4<0>;
+v0x55cc3fcc6860_0 .net8 "gnd", 0 0, L_0x55cc3fcd3d20;  1 drivers, strength-aware
+v0x55cc3fcc6940_0 .net "in", 0 0, L_0x55cc3fcdbff0;  1 drivers
+v0x55cc3fcc6a00_0 .net8 "out", 0 0, RS_0x7f42c07fb858;  alias, 2 drivers, strength-aware
+v0x55cc3fcc6ad0_0 .net8 "vdd", 0 0, L_0x55cc3fcd3dc0;  1 drivers, strength-aware
+S_0x55cc3fcc6bf0 .scope module, "nota_2" "not_gate" 4 103, 4 1 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd3f20 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc090 .functor PMOS 1, L_0x55cc3fcd3f20, L_0x55cc3fcdc2a0, C4<0>, C4<0>;
+L_0x55cc3fcd3e80 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc190 .functor NMOS 1, L_0x55cc3fcd3e80, L_0x55cc3fcdc2a0, C4<0>, C4<0>;
+v0x55cc3fcc6e60_0 .net8 "gnd", 0 0, L_0x55cc3fcd3e80;  1 drivers, strength-aware
+v0x55cc3fcc6f40_0 .net "in", 0 0, L_0x55cc3fcdc2a0;  1 drivers
+v0x55cc3fcc7000_0 .net8 "out", 0 0, RS_0x7f42c07fb978;  alias, 2 drivers, strength-aware
+v0x55cc3fcc70a0_0 .net8 "vdd", 0 0, L_0x55cc3fcd3f20;  1 drivers, strength-aware
+S_0x55cc3fcc71c0 .scope module, "or_ab_gate" "or_gate" 4 104, 4 55 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcc8160_0 .net8 "in1", 0 0, RS_0x7f42c07fb858;  alias, 2 drivers, strength-aware
+v0x55cc3fcc8250_0 .net8 "in2", 0 0, RS_0x7f42c07fb978;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fba68 .resolv tri, L_0x55cc3fcdc400, L_0x55cc3fcdc4c0, L_0x55cc3fcdc5c0;
+v0x55cc3fcc8360_0 .net8 "nor_out", 0 0, RS_0x7f42c07fba68;  3 drivers, strength-aware
+v0x55cc3fcc8450_0 .net8 "out", 0 0, RS_0x7f42c07faec8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcc73f0 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcc71c0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd4080 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc340 .functor PMOS 1, L_0x55cc3fcd4080, RS_0x7f42c07fb858, C4<0>, C4<0>;
+L_0x55cc3fcdc400 .functor PMOS 1, L_0x55cc3fcdc340, RS_0x7f42c07fb978, C4<0>, C4<0>;
+L_0x55cc3fcd3fe0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc4c0 .functor NMOS 1, L_0x55cc3fcd3fe0, RS_0x7f42c07fb858, C4<0>, C4<0>;
+L_0x55cc3fcdc5c0 .functor NMOS 1, L_0x55cc3fcd3fe0, RS_0x7f42c07fb978, C4<0>, C4<0>;
+v0x55cc3fcc7660_0 .net8 "gnd", 0 0, L_0x55cc3fcd3fe0;  1 drivers, strength-aware
+v0x55cc3fcc7740_0 .net8 "in1", 0 0, RS_0x7f42c07fb858;  alias, 2 drivers, strength-aware
+v0x55cc3fcc7830_0 .net8 "in2", 0 0, RS_0x7f42c07fb978;  alias, 2 drivers, strength-aware
+v0x55cc3fcc7930_0 .net8 "out", 0 0, RS_0x7f42c07fba68;  alias, 3 drivers, strength-aware
+v0x55cc3fcc79d0_0 .net8 "pmos1_out", 0 0, L_0x55cc3fcdc340;  1 drivers, strength-aware
+v0x55cc3fcc7ac0_0 .net8 "pwr", 0 0, L_0x55cc3fcd4080;  1 drivers, strength-aware
+S_0x55cc3fcc7bc0 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcc71c0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd41e0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc670 .functor PMOS 1, L_0x55cc3fcd41e0, RS_0x7f42c07fba68, C4<0>, C4<0>;
+L_0x55cc3fcd4140 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc750 .functor NMOS 1, L_0x55cc3fcd4140, RS_0x7f42c07fba68, C4<0>, C4<0>;
+v0x55cc3fcc7de0_0 .net8 "gnd", 0 0, L_0x55cc3fcd4140;  1 drivers, strength-aware
+v0x55cc3fcc7ec0_0 .net8 "in", 0 0, RS_0x7f42c07fba68;  alias, 3 drivers, strength-aware
+v0x55cc3fcc7f80_0 .net8 "out", 0 0, RS_0x7f42c07faec8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc80a0_0 .net8 "vdd", 0 0, L_0x55cc3fcd41e0;  1 drivers, strength-aware
+S_0x55cc3fcc8530 .scope module, "xor_a1a0_gate" "xor_gate" 4 105, 4 66 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+RS_0x7f42c07fbeb8 .resolv tri, L_0x55cc3fcdcfc0, L_0x55cc3fcdd0a0;
+v0x55cc3fcccc00_0 .net8 "and_out1", 0 0, RS_0x7f42c07fbeb8;  2 drivers, strength-aware
+RS_0x7f42c07fc1e8 .resolv tri, L_0x55cc3fcdd4d0, L_0x55cc3fcdd5b0;
+v0x55cc3fcccca0_0 .net8 "and_out2", 0 0, RS_0x7f42c07fc1e8;  2 drivers, strength-aware
+v0x55cc3fcccdf0_0 .net "in1", 0 0, L_0x55cc3fcdddc0;  1 drivers
+v0x55cc3fccce90_0 .net "in2", 0 0, L_0x55cc3fcddf70;  1 drivers
+RS_0x7f42c07fc038 .resolv tri, L_0x55cc3fcdc830, L_0x55cc3fcdc9c0;
+v0x55cc3fcccf30_0 .net8 "not_in1", 0 0, RS_0x7f42c07fc038;  2 drivers, strength-aware
+RS_0x7f42c07fbd38 .resolv tri, L_0x55cc3fcdca50, L_0x55cc3fcdcbe0;
+v0x55cc3fcccfd0_0 .net8 "not_in2", 0 0, RS_0x7f42c07fbd38;  2 drivers, strength-aware
+v0x55cc3fccd070_0 .net8 "out", 0 0, RS_0x7f42c07faef8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcc8760 .scope module, "and_gate1" "and_gate" 4 82, 4 44 0, S_0x55cc3fcc8530;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcc96d0_0 .net "in1", 0 0, L_0x55cc3fcdddc0;  alias, 1 drivers
+v0x55cc3fcc9770_0 .net8 "in2", 0 0, RS_0x7f42c07fbd38;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fbd98 .resolv tri, L_0x55cc3fcdcc70, L_0x55cc3fcdcd30, L_0x55cc3fcdcec0;
+v0x55cc3fcc9840_0 .net8 "nand_out", 0 0, RS_0x7f42c07fbd98;  3 drivers, strength-aware
+v0x55cc3fcc9960_0 .net8 "out", 0 0, RS_0x7f42c07fbeb8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcc89d0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcc8760;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd4600 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdcc70 .functor PMOS 1, L_0x55cc3fcd4600, L_0x55cc3fcdddc0, C4<0>, C4<0>;
+L_0x55cc3fcdcd30 .functor PMOS 1, L_0x55cc3fcd4600, RS_0x7f42c07fbd38, C4<0>, C4<0>;
+L_0x55cc3fcd4560 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdce50 .functor NMOS 1, L_0x55cc3fcd4560, L_0x55cc3fcdddc0, C4<0>, C4<0>;
+L_0x55cc3fcdcec0 .functor NMOS 1, L_0x55cc3fcdce50, RS_0x7f42c07fbd38, C4<0>, C4<0>;
+v0x55cc3fcc8c40_0 .net8 "gnd", 0 0, L_0x55cc3fcd4560;  1 drivers, strength-aware
+v0x55cc3fcc8d20_0 .net "in1", 0 0, L_0x55cc3fcdddc0;  alias, 1 drivers
+v0x55cc3fcc8de0_0 .net8 "in2", 0 0, RS_0x7f42c07fbd38;  alias, 2 drivers, strength-aware
+v0x55cc3fcc8e80_0 .net8 "nmos1_out", 0 0, L_0x55cc3fcdce50;  1 drivers, strength-aware
+v0x55cc3fcc8f40_0 .net8 "out", 0 0, RS_0x7f42c07fbd98;  alias, 3 drivers, strength-aware
+v0x55cc3fcc9050_0 .net8 "pwr", 0 0, L_0x55cc3fcd4600;  1 drivers, strength-aware
+S_0x55cc3fcc9190 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcc8760;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd4760 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdcfc0 .functor PMOS 1, L_0x55cc3fcd4760, RS_0x7f42c07fbd98, C4<0>, C4<0>;
+L_0x55cc3fcd46c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdd0a0 .functor NMOS 1, L_0x55cc3fcd46c0, RS_0x7f42c07fbd98, C4<0>, C4<0>;
+v0x55cc3fcc93b0_0 .net8 "gnd", 0 0, L_0x55cc3fcd46c0;  1 drivers, strength-aware
+v0x55cc3fcc9490_0 .net8 "in", 0 0, RS_0x7f42c07fbd98;  alias, 3 drivers, strength-aware
+v0x55cc3fcc9550_0 .net8 "out", 0 0, RS_0x7f42c07fbeb8;  alias, 2 drivers, strength-aware
+v0x55cc3fcc95f0_0 .net8 "vdd", 0 0, L_0x55cc3fcd4760;  1 drivers, strength-aware
+S_0x55cc3fcc9a00 .scope module, "and_gate2" "and_gate" 4 83, 4 44 0, S_0x55cc3fcc8530;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcca990_0 .net8 "in1", 0 0, RS_0x7f42c07fc038;  alias, 2 drivers, strength-aware
+v0x55cc3fccaa60_0 .net "in2", 0 0, L_0x55cc3fcddf70;  alias, 1 drivers
+RS_0x7f42c07fc0c8 .resolv tri, L_0x55cc3fcdd180, L_0x55cc3fcdd240, L_0x55cc3fcdd3d0;
+v0x55cc3fccab30_0 .net8 "nand_out", 0 0, RS_0x7f42c07fc0c8;  3 drivers, strength-aware
+v0x55cc3fccac50_0 .net8 "out", 0 0, RS_0x7f42c07fc1e8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcc9c30 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcc9a00;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd48c0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdd180 .functor PMOS 1, L_0x55cc3fcd48c0, RS_0x7f42c07fc038, C4<0>, C4<0>;
+L_0x55cc3fcdd240 .functor PMOS 1, L_0x55cc3fcd48c0, L_0x55cc3fcddf70, C4<0>, C4<0>;
+L_0x55cc3fcd4820 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdd360 .functor NMOS 1, L_0x55cc3fcd4820, RS_0x7f42c07fc038, C4<0>, C4<0>;
+L_0x55cc3fcdd3d0 .functor NMOS 1, L_0x55cc3fcdd360, L_0x55cc3fcddf70, C4<0>, C4<0>;
+v0x55cc3fcc9ea0_0 .net8 "gnd", 0 0, L_0x55cc3fcd4820;  1 drivers, strength-aware
+v0x55cc3fcc9f80_0 .net8 "in1", 0 0, RS_0x7f42c07fc038;  alias, 2 drivers, strength-aware
+v0x55cc3fcca040_0 .net "in2", 0 0, L_0x55cc3fcddf70;  alias, 1 drivers
+v0x55cc3fcca110_0 .net8 "nmos1_out", 0 0, L_0x55cc3fcdd360;  1 drivers, strength-aware
+v0x55cc3fcca1d0_0 .net8 "out", 0 0, RS_0x7f42c07fc0c8;  alias, 3 drivers, strength-aware
+v0x55cc3fcca2e0_0 .net8 "pwr", 0 0, L_0x55cc3fcd48c0;  1 drivers, strength-aware
+S_0x55cc3fcca420 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcc9a00;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd4a20 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdd4d0 .functor PMOS 1, L_0x55cc3fcd4a20, RS_0x7f42c07fc0c8, C4<0>, C4<0>;
+L_0x55cc3fcd4980 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdd5b0 .functor NMOS 1, L_0x55cc3fcd4980, RS_0x7f42c07fc0c8, C4<0>, C4<0>;
+v0x55cc3fcca640_0 .net8 "gnd", 0 0, L_0x55cc3fcd4980;  1 drivers, strength-aware
+v0x55cc3fcca720_0 .net8 "in", 0 0, RS_0x7f42c07fc0c8;  alias, 3 drivers, strength-aware
+v0x55cc3fcca7e0_0 .net8 "out", 0 0, RS_0x7f42c07fc1e8;  alias, 2 drivers, strength-aware
+v0x55cc3fcca8b0_0 .net8 "vdd", 0 0, L_0x55cc3fcd4a20;  1 drivers, strength-aware
+S_0x55cc3fccacf0 .scope module, "not_gate1" "not_gate" 4 79, 4 1 0, S_0x55cc3fcc8530;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd4340 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc830 .functor PMOS 1, L_0x55cc3fcd4340, L_0x55cc3fcdddc0, C4<0>, C4<0>;
+L_0x55cc3fcd42a0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdc9c0 .functor NMOS 1, L_0x55cc3fcd42a0, L_0x55cc3fcdddc0, C4<0>, C4<0>;
+v0x55cc3fccaf40_0 .net8 "gnd", 0 0, L_0x55cc3fcd42a0;  1 drivers, strength-aware
+v0x55cc3fccb000_0 .net "in", 0 0, L_0x55cc3fcdddc0;  alias, 1 drivers
+v0x55cc3fccb110_0 .net8 "out", 0 0, RS_0x7f42c07fc038;  alias, 2 drivers, strength-aware
+v0x55cc3fccb200_0 .net8 "vdd", 0 0, L_0x55cc3fcd4340;  1 drivers, strength-aware
+S_0x55cc3fccb2e0 .scope module, "not_gate2" "not_gate" 4 80, 4 1 0, S_0x55cc3fcc8530;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd44a0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdca50 .functor PMOS 1, L_0x55cc3fcd44a0, L_0x55cc3fcddf70, C4<0>, C4<0>;
+L_0x55cc3fcd4400 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdcbe0 .functor NMOS 1, L_0x55cc3fcd4400, L_0x55cc3fcddf70, C4<0>, C4<0>;
+v0x55cc3fccb500_0 .net8 "gnd", 0 0, L_0x55cc3fcd4400;  1 drivers, strength-aware
+v0x55cc3fccb5e0_0 .net "in", 0 0, L_0x55cc3fcddf70;  alias, 1 drivers
+v0x55cc3fccb6f0_0 .net8 "out", 0 0, RS_0x7f42c07fbd38;  alias, 2 drivers, strength-aware
+v0x55cc3fccb7e0_0 .net8 "vdd", 0 0, L_0x55cc3fcd44a0;  1 drivers, strength-aware
+S_0x55cc3fccb8c0 .scope module, "or_gate1" "or_gate" 4 85, 4 55 0, S_0x55cc3fcc8530;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fccc8d0_0 .net8 "in1", 0 0, RS_0x7f42c07fbeb8;  alias, 2 drivers, strength-aware
+v0x55cc3fccc970_0 .net8 "in2", 0 0, RS_0x7f42c07fc1e8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fc4e8 .resolv tri, L_0x55cc3fcdd750, L_0x55cc3fcdd810, L_0x55cc3fcdda20;
+v0x55cc3fccca30_0 .net8 "nor_out", 0 0, RS_0x7f42c07fc4e8;  3 drivers, strength-aware
+v0x55cc3fcccb20_0 .net8 "out", 0 0, RS_0x7f42c07faef8;  alias, 2 drivers, strength-aware
+S_0x55cc3fccbb40 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fccb8c0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd4b80 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdd690 .functor PMOS 1, L_0x55cc3fcd4b80, RS_0x7f42c07fbeb8, C4<0>, C4<0>;
+L_0x55cc3fcdd750 .functor PMOS 1, L_0x55cc3fcdd690, RS_0x7f42c07fc1e8, C4<0>, C4<0>;
+L_0x55cc3fcd4ae0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdd810 .functor NMOS 1, L_0x55cc3fcd4ae0, RS_0x7f42c07fbeb8, C4<0>, C4<0>;
+L_0x55cc3fcdda20 .functor NMOS 1, L_0x55cc3fcd4ae0, RS_0x7f42c07fc1e8, C4<0>, C4<0>;
+v0x55cc3fccbdb0_0 .net8 "gnd", 0 0, L_0x55cc3fcd4ae0;  1 drivers, strength-aware
+v0x55cc3fccbe90_0 .net8 "in1", 0 0, RS_0x7f42c07fbeb8;  alias, 2 drivers, strength-aware
+v0x55cc3fccbfa0_0 .net8 "in2", 0 0, RS_0x7f42c07fc1e8;  alias, 2 drivers, strength-aware
+v0x55cc3fccc090_0 .net8 "out", 0 0, RS_0x7f42c07fc4e8;  alias, 3 drivers, strength-aware
+v0x55cc3fccc130_0 .net8 "pmos1_out", 0 0, L_0x55cc3fcdd690;  1 drivers, strength-aware
+v0x55cc3fccc220_0 .net8 "pwr", 0 0, L_0x55cc3fcd4b80;  1 drivers, strength-aware
+S_0x55cc3fccc360 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fccb8c0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd4ce0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcddc00 .functor PMOS 1, L_0x55cc3fcd4ce0, RS_0x7f42c07fc4e8, C4<0>, C4<0>;
+L_0x55cc3fcd4c40 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcddce0 .functor NMOS 1, L_0x55cc3fcd4c40, RS_0x7f42c07fc4e8, C4<0>, C4<0>;
+v0x55cc3fccc580_0 .net8 "gnd", 0 0, L_0x55cc3fcd4c40;  1 drivers, strength-aware
+v0x55cc3fccc660_0 .net8 "in", 0 0, RS_0x7f42c07fc4e8;  alias, 3 drivers, strength-aware
+v0x55cc3fccc720_0 .net8 "out", 0 0, RS_0x7f42c07faef8;  alias, 2 drivers, strength-aware
+v0x55cc3fccc810_0 .net8 "vdd", 0 0, L_0x55cc3fcd4ce0;  1 drivers, strength-aware
+S_0x55cc3fccd1e0 .scope module, "xor_b1b0_gate" "xor_gate" 4 106, 4 66 0, S_0x55cc3fcc2bc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+RS_0x7f42c07fc9c8 .resolv tri, L_0x55cc3fcde730, L_0x55cc3fcde810;
+v0x55cc3fcd17e0_0 .net8 "and_out1", 0 0, RS_0x7f42c07fc9c8;  2 drivers, strength-aware
+RS_0x7f42c07fccf8 .resolv tri, L_0x55cc3fcdec40, L_0x55cc3fcded20;
+v0x55cc3fcd1910_0 .net8 "and_out2", 0 0, RS_0x7f42c07fccf8;  2 drivers, strength-aware
+v0x55cc3fcd1a60_0 .net "in1", 0 0, L_0x55cc3fcdf530;  1 drivers
+v0x55cc3fcd1b00_0 .net "in2", 0 0, L_0x55cc3fcdf6e0;  1 drivers
+RS_0x7f42c07fcb48 .resolv tri, L_0x55cc3fcde270, L_0x55cc3fcde2e0;
+v0x55cc3fcd1ba0_0 .net8 "not_in1", 0 0, RS_0x7f42c07fcb48;  2 drivers, strength-aware
+RS_0x7f42c07fc848 .resolv tri, L_0x55cc3fcde370, L_0x55cc3fcde3e0;
+v0x55cc3fcd1c40_0 .net8 "not_in2", 0 0, RS_0x7f42c07fc848;  2 drivers, strength-aware
+v0x55cc3fcd1ce0_0 .net8 "out", 0 0, RS_0x7f42c07fb528;  alias, 2 drivers, strength-aware
+S_0x55cc3fccd370 .scope module, "and_gate1" "and_gate" 4 82, 4 44 0, S_0x55cc3fccd1e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcce2e0_0 .net "in1", 0 0, L_0x55cc3fcdf530;  alias, 1 drivers
+v0x55cc3fcce380_0 .net8 "in2", 0 0, RS_0x7f42c07fc848;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fc8a8 .resolv tri, L_0x55cc3fcde470, L_0x55cc3fcde530, L_0x55cc3fcde630;
+v0x55cc3fcce420_0 .net8 "nand_out", 0 0, RS_0x7f42c07fc8a8;  3 drivers, strength-aware
+v0x55cc3fcce540_0 .net8 "out", 0 0, RS_0x7f42c07fc9c8;  alias, 2 drivers, strength-aware
+S_0x55cc3fccd5e0 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fccd370;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd5100 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde470 .functor PMOS 1, L_0x55cc3fcd5100, L_0x55cc3fcdf530, C4<0>, C4<0>;
+L_0x55cc3fcde530 .functor PMOS 1, L_0x55cc3fcd5100, RS_0x7f42c07fc848, C4<0>, C4<0>;
+L_0x55cc3fcd5060 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde5c0 .functor NMOS 1, L_0x55cc3fcd5060, L_0x55cc3fcdf530, C4<0>, C4<0>;
+L_0x55cc3fcde630 .functor NMOS 1, L_0x55cc3fcde5c0, RS_0x7f42c07fc848, C4<0>, C4<0>;
+v0x55cc3fccd850_0 .net8 "gnd", 0 0, L_0x55cc3fcd5060;  1 drivers, strength-aware
+v0x55cc3fccd930_0 .net "in1", 0 0, L_0x55cc3fcdf530;  alias, 1 drivers
+v0x55cc3fccd9f0_0 .net8 "in2", 0 0, RS_0x7f42c07fc848;  alias, 2 drivers, strength-aware
+v0x55cc3fccda90_0 .net8 "nmos1_out", 0 0, L_0x55cc3fcde5c0;  1 drivers, strength-aware
+v0x55cc3fccdb50_0 .net8 "out", 0 0, RS_0x7f42c07fc8a8;  alias, 3 drivers, strength-aware
+v0x55cc3fccdc60_0 .net8 "pwr", 0 0, L_0x55cc3fcd5100;  1 drivers, strength-aware
+S_0x55cc3fccdda0 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fccd370;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd5260 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde730 .functor PMOS 1, L_0x55cc3fcd5260, RS_0x7f42c07fc8a8, C4<0>, C4<0>;
+L_0x55cc3fcd51c0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde810 .functor NMOS 1, L_0x55cc3fcd51c0, RS_0x7f42c07fc8a8, C4<0>, C4<0>;
+v0x55cc3fccdfc0_0 .net8 "gnd", 0 0, L_0x55cc3fcd51c0;  1 drivers, strength-aware
+v0x55cc3fcce0a0_0 .net8 "in", 0 0, RS_0x7f42c07fc8a8;  alias, 3 drivers, strength-aware
+v0x55cc3fcce160_0 .net8 "out", 0 0, RS_0x7f42c07fc9c8;  alias, 2 drivers, strength-aware
+v0x55cc3fcce200_0 .net8 "vdd", 0 0, L_0x55cc3fcd5260;  1 drivers, strength-aware
+S_0x55cc3fcce5e0 .scope module, "and_gate2" "and_gate" 4 83, 4 44 0, S_0x55cc3fccd1e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fccf570_0 .net8 "in1", 0 0, RS_0x7f42c07fcb48;  alias, 2 drivers, strength-aware
+v0x55cc3fccf640_0 .net "in2", 0 0, L_0x55cc3fcdf6e0;  alias, 1 drivers
+RS_0x7f42c07fcbd8 .resolv tri, L_0x55cc3fcde8f0, L_0x55cc3fcde9b0, L_0x55cc3fcdeb40;
+v0x55cc3fccf710_0 .net8 "nand_out", 0 0, RS_0x7f42c07fcbd8;  3 drivers, strength-aware
+v0x55cc3fccf830_0 .net8 "out", 0 0, RS_0x7f42c07fccf8;  alias, 2 drivers, strength-aware
+S_0x55cc3fcce810 .scope module, "nand_gate1" "nand_gate" 4 51, 4 12 0, S_0x55cc3fcce5e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd53c0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde8f0 .functor PMOS 1, L_0x55cc3fcd53c0, RS_0x7f42c07fcb48, C4<0>, C4<0>;
+L_0x55cc3fcde9b0 .functor PMOS 1, L_0x55cc3fcd53c0, L_0x55cc3fcdf6e0, C4<0>, C4<0>;
+L_0x55cc3fcd5320 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdead0 .functor NMOS 1, L_0x55cc3fcd5320, RS_0x7f42c07fcb48, C4<0>, C4<0>;
+L_0x55cc3fcdeb40 .functor NMOS 1, L_0x55cc3fcdead0, L_0x55cc3fcdf6e0, C4<0>, C4<0>;
+v0x55cc3fccea80_0 .net8 "gnd", 0 0, L_0x55cc3fcd5320;  1 drivers, strength-aware
+v0x55cc3fcceb60_0 .net8 "in1", 0 0, RS_0x7f42c07fcb48;  alias, 2 drivers, strength-aware
+v0x55cc3fccec20_0 .net "in2", 0 0, L_0x55cc3fcdf6e0;  alias, 1 drivers
+v0x55cc3fccecf0_0 .net8 "nmos1_out", 0 0, L_0x55cc3fcdead0;  1 drivers, strength-aware
+v0x55cc3fccedb0_0 .net8 "out", 0 0, RS_0x7f42c07fcbd8;  alias, 3 drivers, strength-aware
+v0x55cc3fcceec0_0 .net8 "pwr", 0 0, L_0x55cc3fcd53c0;  1 drivers, strength-aware
+S_0x55cc3fccf000 .scope module, "not_gate1" "not_gate" 4 52, 4 1 0, S_0x55cc3fcce5e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd5520 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdec40 .functor PMOS 1, L_0x55cc3fcd5520, RS_0x7f42c07fcbd8, C4<0>, C4<0>;
+L_0x55cc3fcd5480 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcded20 .functor NMOS 1, L_0x55cc3fcd5480, RS_0x7f42c07fcbd8, C4<0>, C4<0>;
+v0x55cc3fccf220_0 .net8 "gnd", 0 0, L_0x55cc3fcd5480;  1 drivers, strength-aware
+v0x55cc3fccf300_0 .net8 "in", 0 0, RS_0x7f42c07fcbd8;  alias, 3 drivers, strength-aware
+v0x55cc3fccf3c0_0 .net8 "out", 0 0, RS_0x7f42c07fccf8;  alias, 2 drivers, strength-aware
+v0x55cc3fccf490_0 .net8 "vdd", 0 0, L_0x55cc3fcd5520;  1 drivers, strength-aware
+S_0x55cc3fccf8d0 .scope module, "not_gate1" "not_gate" 4 79, 4 1 0, S_0x55cc3fccd1e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd4e40 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde270 .functor PMOS 1, L_0x55cc3fcd4e40, L_0x55cc3fcdf530, C4<0>, C4<0>;
+L_0x55cc3fcd4da0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde2e0 .functor NMOS 1, L_0x55cc3fcd4da0, L_0x55cc3fcdf530, C4<0>, C4<0>;
+v0x55cc3fccfb20_0 .net8 "gnd", 0 0, L_0x55cc3fcd4da0;  1 drivers, strength-aware
+v0x55cc3fccfbe0_0 .net "in", 0 0, L_0x55cc3fcdf530;  alias, 1 drivers
+v0x55cc3fccfcf0_0 .net8 "out", 0 0, RS_0x7f42c07fcb48;  alias, 2 drivers, strength-aware
+v0x55cc3fccfde0_0 .net8 "vdd", 0 0, L_0x55cc3fcd4e40;  1 drivers, strength-aware
+S_0x55cc3fccfec0 .scope module, "not_gate2" "not_gate" 4 80, 4 1 0, S_0x55cc3fccd1e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd4fa0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde370 .functor PMOS 1, L_0x55cc3fcd4fa0, L_0x55cc3fcdf6e0, C4<0>, C4<0>;
+L_0x55cc3fcd4f00 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcde3e0 .functor NMOS 1, L_0x55cc3fcd4f00, L_0x55cc3fcdf6e0, C4<0>, C4<0>;
+v0x55cc3fcd00e0_0 .net8 "gnd", 0 0, L_0x55cc3fcd4f00;  1 drivers, strength-aware
+v0x55cc3fcd01c0_0 .net "in", 0 0, L_0x55cc3fcdf6e0;  alias, 1 drivers
+v0x55cc3fcd02d0_0 .net8 "out", 0 0, RS_0x7f42c07fc848;  alias, 2 drivers, strength-aware
+v0x55cc3fcd03c0_0 .net8 "vdd", 0 0, L_0x55cc3fcd4fa0;  1 drivers, strength-aware
+S_0x55cc3fcd04a0 .scope module, "or_gate1" "or_gate" 4 85, 4 55 0, S_0x55cc3fccd1e0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+v0x55cc3fcd14b0_0 .net8 "in1", 0 0, RS_0x7f42c07fc9c8;  alias, 2 drivers, strength-aware
+v0x55cc3fcd1550_0 .net8 "in2", 0 0, RS_0x7f42c07fccf8;  alias, 2 drivers, strength-aware
+RS_0x7f42c07fcff8 .resolv tri, L_0x55cc3fcdeec0, L_0x55cc3fcdef80, L_0x55cc3fcdf190;
+v0x55cc3fcd1610_0 .net8 "nor_out", 0 0, RS_0x7f42c07fcff8;  3 drivers, strength-aware
+v0x55cc3fcd1700_0 .net8 "out", 0 0, RS_0x7f42c07fb528;  alias, 2 drivers, strength-aware
+S_0x55cc3fcd0720 .scope module, "nor_gate1" "nor_gate" 4 62, 4 28 0, S_0x55cc3fcd04a0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in1";
+    .port_info 1 /INPUT 1 "in2";
+    .port_info 2 /OUTPUT 1 "out";
+L_0x55cc3fcd5680 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdee00 .functor PMOS 1, L_0x55cc3fcd5680, RS_0x7f42c07fc9c8, C4<0>, C4<0>;
+L_0x55cc3fcdeec0 .functor PMOS 1, L_0x55cc3fcdee00, RS_0x7f42c07fccf8, C4<0>, C4<0>;
+L_0x55cc3fcd55e0 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdef80 .functor NMOS 1, L_0x55cc3fcd55e0, RS_0x7f42c07fc9c8, C4<0>, C4<0>;
+L_0x55cc3fcdf190 .functor NMOS 1, L_0x55cc3fcd55e0, RS_0x7f42c07fccf8, C4<0>, C4<0>;
+v0x55cc3fcd0990_0 .net8 "gnd", 0 0, L_0x55cc3fcd55e0;  1 drivers, strength-aware
+v0x55cc3fcd0a70_0 .net8 "in1", 0 0, RS_0x7f42c07fc9c8;  alias, 2 drivers, strength-aware
+v0x55cc3fcd0b80_0 .net8 "in2", 0 0, RS_0x7f42c07fccf8;  alias, 2 drivers, strength-aware
+v0x55cc3fcd0c70_0 .net8 "out", 0 0, RS_0x7f42c07fcff8;  alias, 3 drivers, strength-aware
+v0x55cc3fcd0d10_0 .net8 "pmos1_out", 0 0, L_0x55cc3fcdee00;  1 drivers, strength-aware
+v0x55cc3fcd0e00_0 .net8 "pwr", 0 0, L_0x55cc3fcd5680;  1 drivers, strength-aware
+S_0x55cc3fcd0f40 .scope module, "not_gate1" "not_gate" 4 63, 4 1 0, S_0x55cc3fcd04a0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "in";
+    .port_info 1 /OUTPUT 1 "out";
+L_0x55cc3fcd57e0 .functor BUFT 1, C8<771>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdf370 .functor PMOS 1, L_0x55cc3fcd57e0, RS_0x7f42c07fcff8, C4<0>, C4<0>;
+L_0x55cc3fcd5740 .functor BUFT 1, C8<770>, C4<0>, C4<0>, C4<0>;
+L_0x55cc3fcdf450 .functor NMOS 1, L_0x55cc3fcd5740, RS_0x7f42c07fcff8, C4<0>, C4<0>;
+v0x55cc3fcd1160_0 .net8 "gnd", 0 0, L_0x55cc3fcd5740;  1 drivers, strength-aware
+v0x55cc3fcd1240_0 .net8 "in", 0 0, RS_0x7f42c07fcff8;  alias, 3 drivers, strength-aware
+v0x55cc3fcd1300_0 .net8 "out", 0 0, RS_0x7f42c07fb528;  alias, 2 drivers, strength-aware
+v0x55cc3fcd13f0_0 .net8 "vdd", 0 0, L_0x55cc3fcd57e0;  1 drivers, strength-aware
+S_0x55cc3fcd2680 .scope module, "mux" "mux_4_1" 3 28, 3 3 0, S_0x55cc3fc30ed0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 2 "data0";
+    .port_info 1 /INPUT 2 "data1";
+    .port_info 2 /INPUT 2 "data2";
+    .port_info 3 /INPUT 2 "data3";
+    .port_info 4 /INPUT 32 "control";
+    .port_info 5 /OUTPUT 2 "out";
+v0x55cc3fcd2960_0 .net "control", 31 0, v0x55cc3fcd33a0_0;  1 drivers
+v0x55cc3fcd2a60_0 .net "data0", 1 0, L_0x55cc3fce0780;  alias, 1 drivers
+v0x55cc3fcd2b20_0 .net "data1", 1 0, L_0x55cc3fce3080;  alias, 1 drivers
+v0x55cc3fcd2bc0_0 .net "data2", 1 0, L_0x55cc3fce8f40;  alias, 1 drivers
+v0x55cc3fcd2c60_0 .net "data3", 1 0, L_0x55cc3fced3e0;  alias, 1 drivers
+v0x55cc3fcd2d00_0 .var "out", 1 0;
+E_0x55cc3fcd28f0/0 .event edge, v0x55cc3fcd2960_0, v0x55cc3fcb9c30_0, v0x55cc3fcac680_0, v0x55cc3fcc2a30_0;
+E_0x55cc3fcd28f0/1 .event edge, v0x55cc3fcd2370_0;
+E_0x55cc3fcd28f0 .event/or E_0x55cc3fcd28f0/0, E_0x55cc3fcd28f0/1;
+    .scope S_0x55cc3fcd2680;
+T_0 ;
+    %wait E_0x55cc3fcd28f0;
+    %load/vec4 v0x55cc3fcd2960_0;
+    %dup/vec4;
+    %pushi/vec4 0, 0, 32;
+    %cmp/u;
+    %jmp/1 T_0.0, 6;
+    %dup/vec4;
+    %pushi/vec4 1, 0, 32;
+    %cmp/u;
+    %jmp/1 T_0.1, 6;
+    %dup/vec4;
+    %pushi/vec4 2, 0, 32;
+    %cmp/u;
+    %jmp/1 T_0.2, 6;
+    %dup/vec4;
+    %pushi/vec4 3, 0, 32;
+    %cmp/u;
+    %jmp/1 T_0.3, 6;
+    %jmp T_0.4;
+T_0.0 ;
+    %load/vec4 v0x55cc3fcd2a60_0;
+    %assign/vec4 v0x55cc3fcd2d00_0, 0;
+    %jmp T_0.4;
+T_0.1 ;
+    %load/vec4 v0x55cc3fcd2b20_0;
+    %assign/vec4 v0x55cc3fcd2d00_0, 0;
+    %jmp T_0.4;
+T_0.2 ;
+    %load/vec4 v0x55cc3fcd2bc0_0;
+    %assign/vec4 v0x55cc3fcd2d00_0, 0;
+    %jmp T_0.4;
+T_0.3 ;
+    %load/vec4 v0x55cc3fcd2c60_0;
+    %assign/vec4 v0x55cc3fcd2d00_0, 0;
+    %jmp T_0.4;
+T_0.4 ;
+    %pop/vec4 1;
+    %jmp T_0;
+    .thread T_0, $push;
+    .scope S_0x55cc3fc30ed0;
+T_1 ;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x55cc3fcd3a10_0, 0, 1;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0x55cc3fcd33a0_0, 0, 32;
+T_1.0 ;
+    %load/vec4 v0x55cc3fcd33a0_0;
+    %cmpi/u 4, 0, 32;
+    %jmp/0xz T_1.1, 5;
+    %load/vec4 v0x55cc3fcd33a0_0;
+    %dup/vec4;
+    %pushi/vec4 0, 0, 32;
+    %cmp/u;
+    %jmp/1 T_1.2, 6;
+    %dup/vec4;
+    %pushi/vec4 1, 0, 32;
+    %cmp/u;
+    %jmp/1 T_1.3, 6;
+    %dup/vec4;
+    %pushi/vec4 2, 0, 32;
+    %cmp/u;
+    %jmp/1 T_1.4, 6;
+    %dup/vec4;
+    %pushi/vec4 3, 0, 32;
+    %cmp/u;
+    %jmp/1 T_1.5, 6;
+    %jmp T_1.6;
+T_1.2 ;
+    %vpi_call/w 3 33 "$display", "Test min" {0 0 0};
+    %vpi_call/w 3 33 "$readmemb", "min.mem", v0x55cc3fcd3870 {0 0 0};
+    %jmp T_1.6;
+T_1.3 ;
+    %vpi_call/w 3 34 "$display", "Test max" {0 0 0};
+    %vpi_call/w 3 34 "$readmemb", "max.mem", v0x55cc3fcd3870 {0 0 0};
+    %jmp T_1.6;
+T_1.4 ;
+    %vpi_call/w 3 35 "$display", "Test any" {0 0 0};
+    %vpi_call/w 3 35 "$readmemb", "any.mem", v0x55cc3fcd3870 {0 0 0};
+    %jmp T_1.6;
+T_1.5 ;
+    %vpi_call/w 3 36 "$display", "Test consensus" {0 0 0};
+    %vpi_call/w 3 36 "$readmemb", "consensus.mem", v0x55cc3fcd3870 {0 0 0};
+    %jmp T_1.6;
+T_1.6 ;
+    %pop/vec4 1;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0x55cc3fcd32c0_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0x55cc3fcd3930_0, 0, 32;
+T_1.7 ;
+    %load/vec4 v0x55cc3fcd3930_0;
+    %cmpi/u 9, 0, 32;
+    %jmp/0xz T_1.8, 5;
+    %ix/getv 4, v0x55cc3fcd3930_0;
+    %load/vec4a v0x55cc3fcd3870, 4;
+    %split/vec4 2;
+    %store/vec4 v0x55cc3fcd37b0_0, 0, 2;
+    %split/vec4 2;
+    %store/vec4 v0x55cc3fcd30d0_0, 0, 2;
+    %store/vec4 v0x55cc3fcd2ea0_0, 0, 2;
+    %delay 1, 0;
+    %load/vec4 v0x55cc3fcd3660_0;
+    %parti/s 1, 0, 2;
+    %load/vec4 v0x55cc3fcd37b0_0;
+    %parti/s 1, 0, 2;
+    %cmp/ne;
+    %flag_mov 8, 6;
+    %load/vec4 v0x55cc3fcd3660_0;
+    %parti/s 1, 1, 2;
+    %load/vec4 v0x55cc3fcd37b0_0;
+    %parti/s 1, 1, 2;
+    %cmp/ne;
+    %flag_or 6, 8;
+    %jmp/0xz  T_1.9, 6;
+    %vpi_call/w 3 44 "$display", "Error: inputs a=0b%b b=0b%b", v0x55cc3fcd2ea0_0, v0x55cc3fcd30d0_0 {0 0 0};
+    %vpi_call/w 3 45 "$display", "  outputs: expected 0b%b, actual 0b%b", v0x55cc3fcd37b0_0, v0x55cc3fcd3660_0 {0 0 0};
+    %pushi/vec4 1, 0, 32;
+    %load/vec4 v0x55cc3fcd32c0_0;
+    %add;
+    %store/vec4 v0x55cc3fcd32c0_0, 0, 32;
+T_1.9 ;
+    %load/vec4 v0x55cc3fcd3930_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0x55cc3fcd3930_0, 0, 32;
+    %jmp T_1.7;
+T_1.8 ;
+    %vpi_call/w 3 49 "$display", "%d tests completed with %d errors", v0x55cc3fcd3930_0, v0x55cc3fcd32c0_0 {0 0 0};
+    %load/vec4 v0x55cc3fcd32c0_0;
+    %cmpi/ne 0, 0, 32;
+    %jmp/0xz  T_1.11, 6;
+    %vpi_call/w 3 53 "$display", "FAIL" {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x55cc3fcd3a10_0, 0, 1;
+    %jmp T_1.12;
+T_1.11 ;
+    %vpi_call/w 3 58 "$display", "OK" {0 0 0};
+T_1.12 ;
+    %delay 5, 0;
+    %load/vec4 v0x55cc3fcd33a0_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0x55cc3fcd33a0_0, 0, 32;
+    %jmp T_1.0;
+T_1.1 ;
+    %load/vec4 v0x55cc3fcd3a10_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_1.13, 8;
+    %vpi_call/w 3 62 "$display", "Verdict: OK" {0 0 0};
+    %jmp T_1.14;
+T_1.13 ;
+    %vpi_call/w 3 63 "$display", "Verdict: FAIL" {0 0 0};
+T_1.14 ;
+    %vpi_call/w 3 64 "$finish" {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "ternary_logic_tester.v";
+    "./ternary_logic.v";
